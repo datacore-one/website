@@ -1,19 +1,17 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Services — Datacore | Cognitive Infrastructure &amp; Integration</title>
     <meta name="description" content="Hands-on Datacore v3.0 setup, knowledge migration, PLUR persistent memory wiring, and datacore-core product embedding for founders, operators, and AI-first teams.">
 
-    <!-- Open Graph -->
     <meta property="og:title" content="Services — Datacore | Cognitive Infrastructure &amp; Integration">
     <meta property="og:description" content="Hands-on Datacore v3.0 setup, knowledge migration, PLUR persistent memory wiring, and datacore-core product embedding.">
     <meta property="og:url" content="https://datacore.one/services.html">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://datacore.one/og-image.png">
 
-    <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Services — Datacore | Cognitive Infrastructure &amp; Integration">
     <meta name="twitter:description" content="Hands-on Datacore v3.0 setup, PLUR persistent memory, and datacore-core embedding for solo operators, small teams, and product builders.">
@@ -49,773 +47,171 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
     <style>
         :root {
-            --bg-primary: #0a0a0a;
-            --bg-secondary: #111111;
-            --bg-tertiary: #1a1a1a;
-            --text-primary: #ffffff;
-            --text-secondary: #a0a0a0;
-            --text-muted: #666666;
-            --accent: #3b82f6;
-            --accent-hover: #2563eb;
-            --accent-glow: rgba(59, 130, 246, 0.3);
-            --border: #222222;
-            --success: #10b981;
-            --geometry-color: 59, 130, 246;
-            --card-bg: rgba(17, 17, 17, 0.6);
-            --card-border: rgba(34, 34, 34, 0.5);
-            --section-bg: rgba(10, 10, 10, 0.7);
+            --bg-primary: #07080d;
+            --bg-subtle: #0b0d14;
+            --bg-glass: rgba(255, 255, 255, 0.024);
+            --bg-glass-hover: rgba(255, 255, 255, 0.05);
+            --text-primary: #f3f5f9;
+            --text-secondary: rgba(243, 245, 249, 0.68);
+            --text-muted: rgba(243, 245, 249, 0.42);
+            --accent-soft: #60a5fa;
+            --hairline: rgba(255, 255, 255, 0.08);
+            --hairline-strong: rgba(255, 255, 255, 0.16);
+            --nav-bg: rgba(7, 8, 13, 0.78);
+            --font-display: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+            --font-mono: 'JetBrains Mono', ui-monospace, monospace;
         }
-
         [data-theme="light"] {
-            --bg-primary: #f0f7ff;
-            --bg-secondary: #e6f0fa;
-            --bg-tertiary: #dbe8f5;
-            --text-primary: #1e293b;
-            --text-secondary: #475569;
-            --text-muted: #64748b;
-            --accent: #2563eb;
-            --accent-hover: #1d4ed8;
-            --accent-glow: rgba(37, 99, 235, 0.15);
-            --border: #c7d9ed;
-            --success: #10b981;
-            --geometry-color: 59, 130, 246;
-            --card-bg: linear-gradient(135deg, rgba(224, 237, 255, 0.9) 0%, rgba(237, 244, 255, 0.95) 100%);
-            --card-border: rgba(199, 217, 237, 0.3);
-            --section-bg: rgba(240, 247, 255, 0.8);
+            --bg-primary: #f6f8fc;
+            --bg-subtle: #eef2f8;
+            --bg-glass: rgba(15, 23, 42, 0.025);
+            --bg-glass-hover: rgba(15, 23, 42, 0.05);
+            --text-primary: #0f172a;
+            --text-secondary: rgba(15, 23, 42, 0.68);
+            --text-muted: rgba(15, 23, 42, 0.46);
+            --accent-soft: #1d4ed8;
+            --hairline: rgba(15, 23, 42, 0.09);
+            --hairline-strong: rgba(15, 23, 42, 0.18);
+            --nav-bg: rgba(246, 248, 252, 0.85);
         }
 
         * { margin: 0; padding: 0; box-sizing: border-box; }
-
         body {
-            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            font-family: var(--font-display);
+            font-weight: 300;
             background: var(--bg-primary);
             color: var(--text-primary);
-            line-height: 1.6;
+            line-height: 1.65;
+            -webkit-font-smoothing: antialiased;
+        }
+        .container { max-width: 1120px; margin: 0 auto; padding: 0 28px; }
+        a { color: inherit; }
+        code {
+            font-family: var(--font-mono);
+            font-size: 0.85em;
+            background: var(--bg-glass-hover);
+            padding: 2px 6px;
+            border-radius: 4px;
         }
 
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 24px;
-        }
-
-        /* Canvas - hidden on services page for cleaner business feel */
-
-        /* Navigation */
         nav {
-            position: fixed;
-            top: 0;
-            left: 0;
-            right: 0;
-            z-index: 100;
-            background: transparent;
+            position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+            background: var(--nav-bg); backdrop-filter: blur(16px);
+            border-bottom: 1px solid var(--hairline);
         }
-
-        nav .container {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            height: 64px;
-        }
-
-        .logo {
-            font-family: 'JetBrains Mono', monospace;
-            font-size: 1.25rem;
-            font-weight: 600;
-            color: var(--text-primary);
-            text-decoration: none;
-        }
-
-        .logo span { color: var(--accent); }
-
-        .nav-links {
-            display: flex;
-            gap: 32px;
-            align-items: center;
-        }
-
-        .nav-links a {
-            color: var(--text-secondary);
-            text-decoration: none;
-            font-size: 0.9rem;
-            transition: color 0.2s;
-        }
-
-        .nav-links a:hover { color: var(--text-primary); }
+        nav .container { display: flex; justify-content: space-between; align-items: center; height: 64px; }
+        .logo { font-family: var(--font-mono); font-weight: 500; font-size: 1.08rem; text-decoration: none; }
+        .logo span { color: var(--accent-soft); }
+        .nav-links { display: flex; align-items: center; gap: 30px; }
+        .nav-links a { color: var(--text-secondary); text-decoration: none; font-size: 0.9rem; font-weight: 400; transition: color 0.2s; }
+        .nav-links a:hover, .nav-links a.active { color: var(--text-primary); }
 
         .btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            padding: 9px 24px;
-            border-radius: 100px;
-            font-size: 0.875rem;
-            font-weight: 400;
-            letter-spacing: 0.02em;
-            text-decoration: none;
-            transition: all 0.3s;
-            cursor: pointer;
-            border: 1px solid;
+            display: inline-flex; align-items: center; gap: 8px;
+            padding: 11px 22px; border-radius: 999px; font-size: 0.9rem; font-weight: 400;
+            text-decoration: none; border: 1px solid transparent; transition: all 0.2s;
         }
+        .btn-primary { background: var(--text-primary); color: var(--bg-primary) !important; font-weight: 500; }
+        .btn-primary:hover { opacity: 0.88; }
+        .btn-ghost { background: var(--bg-glass); border-color: var(--hairline); color: var(--text-primary); }
+        .btn-ghost:hover { background: var(--bg-glass-hover); border-color: var(--hairline-strong); }
+        nav .btn-primary { padding: 8px 18px; font-size: 0.84rem; }
 
-        .btn-primary {
-            background: rgba(255, 255, 255, 0.1);
-            border-color: rgba(100, 100, 100, 0.5);
-            color: var(--text-secondary) !important;
-        }
+        .menu-toggle { display: none; flex-direction: column; gap: 5px; background: none; border: none; cursor: pointer; padding: 8px; z-index: 102; }
+        .menu-toggle span { width: 22px; height: 1.5px; background: var(--text-primary); transition: all 0.25s; }
+        .menu-toggle.active span:nth-child(1) { transform: rotate(45deg) translate(4.5px, 4.5px); }
+        .menu-toggle.active span:nth-child(2) { opacity: 0; }
+        .menu-toggle.active span:nth-child(3) { transform: rotate(-45deg) translate(4.5px, -4.5px); }
 
-        .btn-primary:hover {
-            background: rgba(59, 130, 246, 0.4);
-            border-color: rgba(59, 130, 246, 0.6);
-            color: #ffffff !important;
-            box-shadow: 0 0 20px rgba(59, 130, 246, 0.4);
-        }
-
-        .btn-secondary {
-            background: transparent;
-            color: var(--text-secondary);
-            border-color: rgba(100, 100, 100, 0.3);
-        }
-
-        .btn-secondary:hover {
-            border-color: rgba(59, 130, 246, 0.5);
-            color: var(--text-primary);
-        }
-
-        [data-theme="light"] .btn-primary {
-            background: rgba(0, 0, 0, 0.05);
-            border-color: rgba(100, 100, 100, 0.3);
-            color: var(--text-secondary) !important;
-        }
-
-        [data-theme="light"] .btn-primary:hover {
-            background: rgba(37, 99, 235, 0.15);
-            border-color: rgba(37, 99, 235, 0.4);
-            color: var(--accent) !important;
-            box-shadow: 0 0 20px rgba(37, 99, 235, 0.2);
-        }
-
-        [data-theme="light"] .btn-secondary {
-            background: transparent;
-            border-color: rgba(100, 100, 100, 0.2);
-        }
-
-        [data-theme="light"] .btn-secondary:hover {
-            border-color: var(--accent);
-            color: var(--accent);
-        }
-
-        /* Mobile Menu */
-        .menu-toggle {
-            display: none;
-            background: none;
-            border: none;
-            cursor: pointer;
-            padding: 8px;
-            z-index: 102;
-        }
-
-        .menu-toggle span {
-            display: block;
-            width: 24px;
-            height: 2px;
-            background: var(--text-primary);
-            margin: 6px 0;
-            transition: all 0.3s ease;
-            border-radius: 2px;
-        }
-
-        .menu-toggle.active span:nth-child(1) {
-            transform: rotate(45deg) translate(5px, 6px);
-        }
-
-        .menu-toggle.active span:nth-child(2) {
-            opacity: 0;
-        }
-
-        .menu-toggle.active span:nth-child(3) {
-            transform: rotate(-45deg) translate(5px, -6px);
-        }
-
-        @media (max-width: 768px) {
-            .menu-toggle {
-                display: block;
-            }
-
-            .nav-links.mobile-open {
-                display: flex !important;
-                flex-direction: column;
-                position: fixed;
-                top: 0;
-                left: 0;
-                right: 0;
-                bottom: 0;
-                background: var(--bg-primary);
-                justify-content: center;
-                align-items: center;
-                gap: 24px;
-                z-index: 101;
-            }
-
-            .nav-links.mobile-open a {
-                font-size: 1.25rem;
-                color: var(--text-primary);
-            }
-        }
-
-        /* Theme Toggle */
         .theme-toggle {
-            position: fixed;
-            top: 12px;
-            right: 24px;
-            z-index: 101;
-            background: var(--bg-tertiary);
-            border: 1px solid var(--border);
-            border-radius: 50%;
-            width: 40px;
-            height: 40px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            cursor: pointer;
-            transition: all 0.3s ease;
-            color: var(--text-secondary);
-            font-size: 1.1rem;
+            position: fixed; bottom: 24px; right: 24px; z-index: 100;
+            width: 42px; height: 42px; border-radius: 50%;
+            background: var(--nav-bg); backdrop-filter: blur(12px);
+            border: 1px solid var(--hairline); color: var(--text-secondary);
+            cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 1rem;
         }
+        .theme-toggle .icon-sun { display: none; }
+        .theme-toggle .icon-moon { display: inline; }
+        [data-theme="light"] .theme-toggle .icon-sun { display: inline; }
+        [data-theme="light"] .theme-toggle .icon-moon { display: none; }
 
-        .theme-toggle:hover {
-            border-color: var(--accent);
-            color: var(--accent);
-            transform: rotate(15deg);
+        .eyebrow {
+            font-family: var(--font-mono); font-size: 0.74rem; letter-spacing: 0.12em;
+            text-transform: uppercase; color: var(--text-muted); margin-bottom: 18px;
         }
-
-        .theme-toggle .icon-sun,
-        .theme-toggle .icon-moon {
-            position: absolute;
-            transition: opacity 0.3s, transform 0.3s;
+        .text-link {
+            color: var(--text-primary); text-decoration: none;
+            border-bottom: 1px solid var(--hairline-strong); padding-bottom: 2px;
         }
+        .text-link:hover { color: var(--accent-soft); border-bottom-color: var(--accent-soft); }
 
-        .theme-toggle .icon-sun { opacity: 0; transform: rotate(-90deg); }
-        .theme-toggle .icon-moon { opacity: 1; transform: rotate(0deg); }
-        [data-theme="light"] .theme-toggle .icon-sun { opacity: 1; transform: rotate(0deg); }
-        [data-theme="light"] .theme-toggle .icon-moon { opacity: 0; transform: rotate(90deg); }
-
-        /* Hero */
-        .hero {
-            display: flex;
-            align-items: center;
-            padding-top: 120px;
-            padding-bottom: 40px;
-            position: relative;
-            z-index: 2;
-        }
-
-        .hero-content {
-            max-width: 750px;
-            text-align: center;
-            margin: 0 auto;
-        }
-
-        .hero-badge {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            padding: 6px 16px;
-            background: var(--bg-tertiary);
-            border: 1px solid var(--border);
-            border-radius: 100px;
-            font-family: 'JetBrains Mono', monospace;
-            font-size: 0.75rem;
-            font-weight: 500;
-            letter-spacing: 0.05em;
-            text-transform: uppercase;
-            color: var(--text-muted);
-            margin-bottom: 24px;
-        }
-
+        .hero { padding: 148px 0 84px; border-bottom: 1px solid var(--hairline); }
         .hero h1 {
-            font-size: clamp(2.5rem, 6vw, 3.5rem);
-            font-weight: 300;
-            line-height: 1.1;
-            margin-bottom: 16px;
-            letter-spacing: -0.02em;
+            font-size: clamp(2.6rem, 6vw, 4.4rem); font-weight: 300; line-height: 1.05;
+            letter-spacing: -0.035em; max-width: 780px; margin-bottom: 22px;
         }
+        .hero h1 .accent { color: var(--accent-soft); font-weight: 400; }
+        .hero .lead { font-size: 1.12rem; color: var(--text-secondary); max-width: 640px; margin-bottom: 32px; }
+        .actions { display: flex; gap: 12px; flex-wrap: wrap; }
 
-        .hero h1 .highlight {
-            background: linear-gradient(135deg, var(--accent), #8b5cf6);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
+        .band { padding: 96px 0; border-bottom: 1px solid var(--hairline); }
+        .band-subtle { background: var(--bg-subtle); }
+        h2 {
+            font-size: clamp(1.8rem, 3.6vw, 2.7rem); font-weight: 300;
+            letter-spacing: -0.03em; line-height: 1.15; margin-bottom: 14px;
         }
+        .section-lead { color: var(--text-secondary); font-size: 1.04rem; max-width: 640px; margin-bottom: 44px; }
 
-        .hero .subtitle {
-            font-size: 1.15rem;
-            color: var(--accent);
-            margin-bottom: 16px;
-            font-weight: 500;
-            letter-spacing: 0.01em;
+        /* Hairline grids (zero colored card borders) */
+        .grid-3 {
+            display: grid; grid-template-columns: repeat(3, 1fr);
+            border-top: 1px solid var(--hairline); border-left: 1px solid var(--hairline);
         }
-
-        .hero .description {
-            font-size: 1.1rem;
-            color: var(--text-secondary);
-            margin-bottom: 40px;
-            max-width: 600px;
-            margin-left: auto;
-            margin-right: auto;
-            line-height: 1.7;
+        .grid-4 {
+            display: grid; grid-template-columns: repeat(4, 1fr);
+            border-top: 1px solid var(--hairline); border-left: 1px solid var(--hairline);
         }
-
-        .hero-buttons {
-            display: flex;
-            gap: 16px;
-            flex-wrap: wrap;
-            justify-content: center;
+        .grid-2 {
+            display: grid; grid-template-columns: repeat(2, 1fr);
+            border-top: 1px solid var(--hairline); border-left: 1px solid var(--hairline);
         }
-
-        /* Sections */
-        .section {
-            padding: 80px 0;
-            position: relative;
-            z-index: 2;
-        }
-
-        .section-opaque {
-            background: var(--bg-primary);
-        }
-
-        .section-header {
-            text-align: center;
-            margin-bottom: 64px;
-        }
-
-        .section-header h2 {
-            font-size: clamp(1.75rem, 4vw, 2.5rem);
-            font-weight: 300;
-            margin-bottom: 16px;
-            letter-spacing: -0.01em;
-        }
-
-        .section-header p {
-            color: var(--text-secondary);
-            font-size: 1.1rem;
-            max-width: 600px;
-            margin: 0 auto;
-        }
-
-        [data-theme="light"] .tier-card,
-        [data-theme="light"] .stack-item,
-        [data-theme="light"] .audience-card,
-        [data-theme="light"] .waitlist-box {
-            background: #ffffff;
-            border-color: #d0daea;
-            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
-        }
-
-        /* Tiers */
-        .tiers-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 32px;
-            max-width: 1000px;
-            margin: 0 auto;
-        }
-
-        .tier-card {
-            background: var(--bg-secondary);
-            border: 1px solid var(--border);
-            border-radius: 16px;
-            padding: 36px 28px;
-            display: flex;
-            flex-direction: column;
-            transition: all 0.3s;
-            position: relative;
-        }
-
-        .tier-card:nth-child(1) { border-top: 3px solid var(--success); }
-        .tier-card:nth-child(2) { border-top: 3px solid #8b5cf6; }
-        .tier-card:nth-child(3) { border-top: 3px solid var(--accent); }
-
-        .tier-card:nth-child(1):hover {
-            box-shadow: 0 0 30px rgba(16, 185, 129, 0.15);
-            border-color: rgba(16, 185, 129, 0.3);
-            border-top-color: var(--success);
-            transform: translateY(-4px);
-        }
-
-        .tier-card:nth-child(2):hover {
-            box-shadow: 0 0 30px rgba(139, 92, 246, 0.15);
-            border-color: rgba(139, 92, 246, 0.3);
-            border-top-color: #8b5cf6;
-            transform: translateY(-4px);
-        }
-
-        .tier-card:nth-child(3):hover {
-            box-shadow: 0 0 30px rgba(59, 130, 246, 0.15);
-            border-color: rgba(59, 130, 246, 0.3);
-            border-top-color: var(--accent);
-            transform: translateY(-4px);
-        }
-
-        .tier-label {
-            font-family: 'JetBrains Mono', monospace;
-            font-size: 0.7rem;
-            font-weight: 500;
-            letter-spacing: 0.08em;
-            text-transform: uppercase;
-            margin-bottom: 12px;
-        }
-
-        .tier-card:nth-child(1) .tier-label { color: var(--success); }
-        .tier-card:nth-child(2) .tier-label { color: #8b5cf6; }
-        .tier-card:nth-child(3) .tier-label { color: var(--accent); }
-
-        .tier-card h3 {
-            font-size: 1.3rem;
-            font-weight: 500;
-            margin-bottom: 8px;
-        }
-
-        .tier-best-for {
-            font-size: 0.85rem;
-            color: var(--text-muted);
-            margin-bottom: 20px;
-            font-style: italic;
-        }
-
-        .tier-features {
-            list-style: none;
-            padding: 0;
-            flex-grow: 1;
-        }
-
-        .tier-features li {
-            color: var(--text-secondary);
-            font-size: 0.9rem;
-            padding: 8px 0;
-            border-bottom: 1px solid var(--border);
-            display: flex;
-            align-items: flex-start;
-            gap: 10px;
-        }
-
-        .tier-features li:last-child { border-bottom: none; }
-
-        .tier-features .check {
-            color: var(--success);
-            font-size: 0.85rem;
-            flex-shrink: 0;
-            margin-top: 2px;
-        }
-
-        .tiers-cta {
-            text-align: center;
-            margin-top: 48px;
-        }
-
-        /* Process Steps */
-        .process-grid {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 24px;
-            max-width: 1000px;
-            margin: 0 auto;
-            position: relative;
-        }
-
-        .process-step {
-            text-align: center;
-            position: relative;
-        }
-
-        .process-step:not(:last-child)::after {
-            content: '\2192';
-            position: absolute;
-            right: -18px;
-            top: 36px;
-            font-size: 1.5rem;
-            color: var(--text-muted);
-            z-index: 3;
-        }
-
-        .process-number {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            width: 48px;
-            height: 48px;
-            border-radius: 50%;
-            background: var(--bg-tertiary);
-            border: 1px solid var(--border);
-            font-family: 'JetBrains Mono', monospace;
-            font-size: 1rem;
-            font-weight: 500;
-            color: var(--accent);
-            margin-bottom: 16px;
-        }
-
-        .process-step h3 {
-            font-size: 1.1rem;
-            font-weight: 500;
-            margin-bottom: 8px;
-        }
-
-        .process-step p {
-            color: var(--text-secondary);
-            font-size: 0.85rem;
-            line-height: 1.6;
-        }
-
-        /* Stack / Credibility */
-        .stack-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 24px;
-            max-width: 800px;
-            margin: 0 auto;
-        }
-
-        .stack-item {
-            display: flex;
-            gap: 16px;
-            align-items: flex-start;
-            padding: 20px;
-            background: var(--bg-secondary);
-            border: 1px solid var(--card-border);
-            border-radius: 12px;
-        }
-
-        .stack-icon {
-            font-size: 1.5rem;
-            flex-shrink: 0;
-            font-family: 'JetBrains Mono', monospace;
-            color: var(--accent);
-        }
-
-        .stack-item h4 {
-            font-size: 0.95rem;
-            font-weight: 500;
-            margin-bottom: 4px;
-        }
-
-        .stack-item p {
-            color: var(--text-secondary);
-            font-size: 0.85rem;
-            line-height: 1.6;
-        }
-
-        .stack-item a {
-            color: var(--accent);
-            text-decoration: none;
-        }
-
-        .stack-item a:hover { text-decoration: underline; }
-
-        /* Desktop App Waitlist */
-        .waitlist-box {
-            max-width: 500px;
-            margin: 48px auto 0;
-            text-align: center;
-            background: var(--bg-secondary);
-            border: 1px solid var(--border);
-            border-radius: 16px;
-            padding: 32px;
-        }
-
-        .waitlist-box h4 {
-            font-size: 1rem;
-            font-weight: 500;
-            margin-bottom: 8px;
-        }
-
-        .waitlist-box p {
-            color: var(--text-secondary);
-            font-size: 0.9rem;
-            margin-bottom: 16px;
-        }
-
-        .waitlist-form {
-            display: flex;
-            gap: 0;
-            border: 1px solid var(--border);
-            border-radius: 8px;
-            overflow: hidden;
-        }
-
-        .waitlist-form input {
-            flex: 1;
-            padding: 10px 16px;
-            background: var(--bg-primary);
-            border: none;
-            color: var(--text-primary);
-            font-family: inherit;
-            font-size: 0.9rem;
-            outline: none;
-        }
-
-        .waitlist-form input::placeholder {
-            color: var(--text-muted);
-        }
-
-        .waitlist-form button {
-            padding: 10px 20px;
-            background: var(--accent);
-            color: white;
-            border: none;
-            font-family: inherit;
-            font-size: 0.85rem;
-            font-weight: 500;
-            cursor: pointer;
+        .cell {
+            padding: 34px 28px;
+            border-right: 1px solid var(--hairline); border-bottom: 1px solid var(--hairline);
             transition: background 0.2s;
         }
+        .cell:hover { background: var(--bg-glass); }
+        .cell-kicker { font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-muted); margin-bottom: 14px; letter-spacing: 0.06em; }
+        .cell h3 { font-size: 1.2rem; font-weight: 500; margin-bottom: 6px; }
+        .cell .sub { font-size: 0.88rem; color: var(--text-muted); margin-bottom: 22px; }
+        .cell ul { list-style: none; border-top: 1px solid var(--hairline); }
+        .cell li { padding: 10px 0; border-bottom: 1px solid var(--hairline); font-size: 0.92rem; color: var(--text-secondary); }
+        .cell p { font-size: 0.94rem; color: var(--text-secondary); line-height: 1.6; }
 
-        .waitlist-form button:hover {
-            background: var(--accent-hover);
-        }
+        .cta-band { padding: 96px 0; text-align: center; border-bottom: 1px solid var(--hairline); }
+        .cta-band p { color: var(--text-secondary); margin: 0 auto 28px; max-width: 560px; }
 
-        /* Audience Columns */
-        .audience-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 32px;
-            max-width: 900px;
-            margin: 0 auto;
-        }
+        footer { padding: 40px 0 56px; }
+        .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; }
+        .footer-links { display: flex; gap: 22px; flex-wrap: wrap; font-size: 0.86rem; color: var(--text-secondary); }
+        .footer-links a { text-decoration: none; }
+        .footer-links a:hover { color: var(--text-primary); }
+        .footer-note { font-family: var(--font-mono); font-size: 0.74rem; color: var(--text-muted); }
 
-        .audience-card {
-            background: var(--bg-secondary);
-            border: 1px solid var(--card-border);
-            border-radius: 16px;
-            padding: 36px;
-        }
-
-        .audience-card .card-label {
-            font-family: 'JetBrains Mono', monospace;
-            font-size: 0.75rem;
-            font-weight: 500;
-            letter-spacing: 0.05em;
-            text-transform: uppercase;
-            color: var(--accent);
-            margin-bottom: 16px;
-        }
-
-        .audience-card h3 {
-            font-size: 1.25rem;
-            font-weight: 500;
-            margin-bottom: 12px;
-        }
-
-        .audience-card p {
-            color: var(--text-secondary);
-            font-size: 0.95rem;
-            line-height: 1.7;
-        }
-
-        /* CTA */
-        .cta {
-            text-align: center;
-            background: var(--bg-secondary) !important;
-        }
-
-        .cta h2 {
-            font-size: clamp(1.75rem, 4vw, 2.5rem);
-            font-weight: 300;
-            margin-bottom: 16px;
-            letter-spacing: -0.01em;
-        }
-
-        .cta p {
-            color: var(--text-secondary);
-            font-size: 1.1rem;
-            margin-bottom: 40px;
-            max-width: 500px;
-            margin-left: auto;
-            margin-right: auto;
-        }
-
-        /* Footer */
-        footer {
-            padding: 40px 0;
-            text-align: center;
-            position: relative;
-            z-index: 2;
-        }
-
-        footer a {
-            color: var(--text-muted);
-            text-decoration: none;
-            font-size: 0.85rem;
-        }
-
-        footer a:hover { color: var(--text-primary); }
-
-        .footer-tagline {
-            color: var(--text-muted);
-            font-size: 0.8rem;
-            margin-top: 16px;
-        }
-
-        .footer-powered {
-            color: var(--text-muted);
-            font-size: 0.75rem;
-            margin-top: 8px;
-            opacity: 0.5;
-        }
-
-        .footer-line {
-            display: flex;
-            gap: 16px;
-            justify-content: center;
-            align-items: center;
-            flex-wrap: wrap;
-        }
-
-        .footer-line span {
-            color: var(--text-muted);
-            opacity: 0.3;
-        }
-
-        .footer-line a {
-            color: var(--text-muted);
-            text-decoration: none;
-            font-size: 0.85rem;
-        }
-
-        .footer-line a:hover { color: var(--text-primary); }
-
-        /* Responsive */
-        @media (max-width: 768px) {
-            .nav-links { display: none; }
-
-            .tiers-grid {
-                grid-template-columns: 1fr;
+        @media (max-width: 900px) {
+            .grid-3, .grid-4, .grid-2 { grid-template-columns: 1fr; border-left: none; }
+            .cell { border-right: none; padding: 24px 0; }
+            .menu-toggle { display: flex; }
+            .nav-links {
+                position: fixed; inset: 0; background: var(--bg-primary);
+                flex-direction: column; justify-content: center; gap: 24px;
+                opacity: 0; pointer-events: none; transition: opacity 0.25s;
             }
-
-            .process-grid {
-                grid-template-columns: 1fr 1fr;
-                gap: 32px;
-            }
-
-            .process-step:not(:last-child)::after {
-                display: none;
-            }
-
-            .stack-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .audience-grid {
-                grid-template-columns: 1fr;
-            }
-        }
-
-        @media (max-width: 480px) {
-            .process-grid {
-                grid-template-columns: 1fr;
-            }
+            .nav-links.mobile-open { opacity: 1; pointer-events: auto; }
+            .nav-links a { font-size: 1.25rem; }
         }
     </style>
 </head>
@@ -829,261 +225,193 @@
         <div class="container">
             <a href="index.html" class="logo">data<span>core</span></a>
             <div class="nav-links" id="nav-links">
+                <a href="index.html">Home</a>
                 <a href="features.html">Features</a>
                 <a href="architecture.html">Architecture</a>
                 <a href="index.html#modules">Modules</a>
                 <a href="index.html#embed">Embed</a>
-                <a href="services.html" style="color: var(--text-primary);">Services</a>
+                <a href="services.html" class="active">Services</a>
                 <a href="index.html#install" class="btn btn-primary">Install</a>
             </div>
             <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">
-                <span></span>
-                <span></span>
-                <span></span>
+                <span></span><span></span><span></span>
             </button>
         </div>
     </nav>
 
-    <!-- HERO -->
-    <section class="hero">
+    <header class="hero">
         <div class="container">
-            <div class="hero-content">
-                <span class="hero-badge">Services &amp; Integration</span>
-                <h1>Cognitive infrastructure.<br><span class="highlight">Built with you.</span></h1>
-                <p class="subtitle">For technical founders, solo operators, small AI-first teams, and product builders.</p>
-                <p class="description">Datacore is free and open source (MIT) to install yourself. When you want scattered company knowledge migrated cleanly, a team workspace wired with PLUR persistent memory, or help embedding <code>datacore-core</code> into your product, we build it with you.</p>
-                <div class="hero-buttons">
-                    <a href="mailto:hello@datacore.one" class="btn btn-primary" onclick="posthog.capture('services_hero_contact')">Get in touch</a>
-                    <a href="index.html#install" class="btn btn-secondary" onclick="posthog.capture('services_hero_install')">Install it yourself</a>
-                </div>
+            <div class="eyebrow">Services &amp; Integration</div>
+            <h1>Cognitive infrastructure.<br><span class="accent">Built with you.</span></h1>
+            <p class="lead">Datacore is free and open source (MIT) to install yourself. When you want scattered company knowledge migrated cleanly, a team fleet wired with PLUR memory, or help embedding <code>datacore-core</code> into your product, we build it with you.</p>
+            <div class="actions">
+                <a href="mailto:hello@datacore.one" class="btn btn-primary" onclick="posthog.capture('services_hero_contact')">Get in touch</a>
+                <a href="index.html#install" class="btn btn-ghost" onclick="posthog.capture('services_hero_install')">Install it yourself</a>
             </div>
         </div>
-    </section>
+    </header>
 
-    <!-- WHAT YOU GET -->
-    <section class="section">
+    <section class="band band-subtle">
         <div class="container">
-            <div class="section-header">
-                <h2>Three ways we help.</h2>
-                <p>Everything runs locally on your own infrastructure in plain text and Git. Zero vendor lock-in.</p>
-            </div>
-            <div class="tiers-grid">
-                <div class="tier-card">
-                    <div class="tier-label">Track 1</div>
+            <div class="eyebrow">Tracks</div>
+            <h2>Three ways we help.</h2>
+            <p class="section-lead">Everything lives on your own machines and Git repos in plain text. Zero vendor lock-in.</p>
+            <div class="grid-3">
+                <div class="cell">
+                    <div class="cell-kicker">01 &middot; SOLO</div>
                     <h3>Operator Workspace</h3>
-                    <p class="tier-best-for">Best for technical founders and solo operators</p>
-                    <ul class="tier-features">
-                        <li><span class="check">&#10003;</span> Spaces structured around your active ventures</li>
-                        <li><span class="check">&#10003;</span> Existing notes, docs, and research ingested cleanly</li>
-                        <li><span class="check">&#10003;</span> PLUR persistent memory wired across your AI tools</li>
-                        <li><span class="check">&#10003;</span> Getting Things Done (GTD) ledger &amp; session capture</li>
-                        <li><span class="check">&#10003;</span> Hands-on walkthrough session</li>
+                    <div class="sub">Technical founders and solo operators</div>
+                    <ul>
+                        <li>Spaces structured around active ventures</li>
+                        <li>Existing notes and research ingested cleanly</li>
+                        <li>PLUR persistent memory wired across tools</li>
+                        <li>Getting Things Done (GTD) ledger &amp; capture</li>
+                        <li>Hands-on walkthrough session</li>
                     </ul>
                 </div>
-                <div class="tier-card">
-                    <div class="tier-label">Track 2</div>
+                <div class="cell">
+                    <div class="cell-kicker">02 &middot; TEAM</div>
                     <h3>Team &amp; Autonomous Fleet</h3>
-                    <p class="tier-best-for">Best for small AI-first teams (2&ndash;10 people)</p>
-                    <ul class="tier-features">
-                        <li><span class="check">&#10003;</span> Isolated personal and shared Git spaces</li>
-                        <li><span class="check">&#10003;</span> Federated PLUR memory stores by team scope</li>
-                        <li><span class="check">&#10003;</span> Guarded overnight runner with policy &amp; review gates</li>
-                        <li><span class="check">&#10003;</span> Deterministic Git fleet sync across machines</li>
-                        <li><span class="check">&#10003;</span> Custom modules for your domain workflows</li>
+                    <div class="sub">Small AI-first teams (2&ndash;10 people)</div>
+                    <ul>
+                        <li>Isolated personal and shared Git spaces</li>
+                        <li>Federated PLUR stores by team scope</li>
+                        <li>Guarded overnight runner &amp; review gates</li>
+                        <li>Deterministic Git sync across machines</li>
+                        <li>Custom domain modules</li>
                     </ul>
                 </div>
-                <div class="tier-card">
-                    <div class="tier-label">Track 3</div>
+                <div class="cell">
+                    <div class="cell-kicker">03 &middot; PRODUCT</div>
                     <h3>Embed <code>datacore-core</code></h3>
-                    <p class="tier-best-for">Best for teams building AI-native products</p>
-                    <ul class="tier-features">
-                        <li><span class="check">&#10003;</span> Architecture &amp; integration of <code>datacore-core</code> v3.0</li>
-                        <li><span class="check">&#10003;</span> Postgres / multi-tenant Protocol adapters</li>
-                        <li><span class="check">&#10003;</span> Role manifests, capability guards &amp; lease fencing</li>
-                        <li><span class="check">&#10003;</span> PLUR persistent memory integration over MCP</li>
-                        <li><span class="check">&#10003;</span> Direct engineering support from the core maintainers</li>
+                    <div class="sub">Teams building AI-native products</div>
+                    <ul>
+                        <li><code>datacore-core</code> v3.0 architecture integration</li>
+                        <li>Postgres multi-tenant Protocol adapters</li>
+                        <li>Role manifests, capability &amp; lease guards</li>
+                        <li>PLUR memory integration over MCP</li>
+                        <li>Direct engineering support from maintainers</li>
                     </ul>
                 </div>
             </div>
-            <p style="text-align: center; color: var(--text-muted); font-size: 0.95rem; margin-top: 32px; font-style: italic;">Clean data and durable memory that compound across every AI session.</p>
-            <div class="tiers-cta">
-                <a href="mailto:hello@datacore.one" class="btn btn-primary" onclick="posthog.capture('services_tiers_contact')">Get in touch</a>
-            </div>
         </div>
     </section>
 
-    <!-- HOW IT WORKS -->
-    <section class="section section-opaque">
+    <section class="band">
         <div class="container">
-            <div class="section-header">
-                <h2>How it works</h2>
-            </div>
-            <div class="process-grid">
-                <div class="process-step">
-                    <div class="process-number">1</div>
+            <div class="eyebrow">Process</div>
+            <h2>From scattered docs to compounding system in days.</h2>
+            <div class="grid-4" style="margin-top: 36px;">
+                <div class="cell">
+                    <div class="cell-kicker">STEP 01</div>
                     <h3>Scope</h3>
-                    <p>We map your workflows, repositories, AI tools, and what data actually drives your decisions.</p>
+                    <p>Map your workflows, repos, AI harnesses, and what data actually drives decisions.</p>
                 </div>
-                <div class="process-step">
-                    <div class="process-number">2</div>
+                <div class="cell">
+                    <div class="cell-kicker">STEP 02</div>
                     <h3>Build</h3>
-                    <p>We configure your spaces, migrate existing knowledge, wire PLUR memory, and set up guarded workflows &mdash; in days, not months.</p>
+                    <p>Configure spaces, migrate existing knowledge, wire PLUR memory, and enable guardrails.</p>
                 </div>
-                <div class="process-step">
-                    <div class="process-number">3</div>
+                <div class="cell">
+                    <div class="cell-kicker">STEP 03</div>
                     <h3>Handoff</h3>
-                    <p>Everything lives in your own Git repos and local files. You get a working system plus a live walkthrough.</p>
+                    <p>Everything lives in your own Git repos and files. Live walkthrough so you own it completely.</p>
                 </div>
-                <div class="process-step">
-                    <div class="process-number">4</div>
+                <div class="cell">
+                    <div class="cell-kicker">STEP 04</div>
                     <h3>Extend</h3>
-                    <p>Optional ongoing advisory for custom modules, fleet tuning, or <code>datacore-core</code> product integration as you scale.</p>
+                    <p>Optional advisory for custom modules, fleet tuning, or <code>datacore-core</code> embedding.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- THE STACK -->
-    <section class="section">
+    <section class="band band-subtle">
         <div class="container">
-            <div class="section-header">
-                <h2>What powers this</h2>
-            </div>
-            <div class="stack-grid">
-                <div class="stack-item">
-                    <div class="stack-icon">&loz;</div>
-                    <div>
-                        <h4>Free &amp; open source (MIT)</h4>
-                        <p>Fully open, backed by 49 open specifications (Datacore Improvement Proposals). Inspect, modify, fork, or embed with zero vendor lock-in. <a href="https://github.com/datacore-one/datacore" target="_blank" rel="noopener">View on GitHub</a></p>
-                    </div>
+            <div class="eyebrow">Under the Hood</div>
+            <h2>Open stack. Zero lock-in.</h2>
+            <div class="grid-2" style="margin-top: 36px;">
+                <div class="cell">
+                    <div class="cell-kicker">MIT &middot; 49 DIPS</div>
+                    <h3>Free &amp; open source</h3>
+                    <p>Inspect, modify, fork, or embed with no license surprises. <a href="https://github.com/datacore-one/datacore" class="text-link" target="_blank" rel="noopener">View on GitHub</a></p>
                 </div>
-                <div class="stack-item">
-                    <div class="stack-icon">&#9670;</div>
-                    <div>
-                        <h4>Local-only &amp; plain text</h4>
-                        <p>Your knowledge stays on your machine in Markdown, YAML, and org-mode. No cloud accounts. Privacy by architecture, not policy.</p>
-                    </div>
+                <div class="cell">
+                    <div class="cell-kicker">PLAIN TEXT &amp; GIT</div>
+                    <h3>Local-only by architecture</h3>
+                    <p>Markdown, YAML, and org-mode on your own drive. No cloud accounts required.</p>
                 </div>
-                <div class="stack-item">
-                    <div class="stack-icon">&#10047;</div>
-                    <div>
-                        <h4>Persistent memory via PLUR</h4>
-                        <p>Powered by <a href="https://plur.ai" target="_blank" rel="noopener">PLUR</a> (Apache-2.0, open YAML format). Every correction makes your AI sharper &mdash; recalled locally across sessions with no cloud API calls.</p>
-                    </div>
+                <div class="cell">
+                    <div class="cell-kicker">APACHE-2.0</div>
+                    <h3>Persistent memory via PLUR</h3>
+                    <p>Powered by <a href="https://plur.ai" class="text-link" target="_blank" rel="noopener">PLUR</a>. Every correction makes your AI sharper with local search and no external API calls.</p>
                 </div>
-                <div class="stack-item">
-                    <div class="stack-icon">&gt;_</div>
-                    <div>
-                        <h4>Works with every AI harness</h4>
-                        <p>Runs over the Model Context Protocol (MCP) and native adapters across Claude Code, Codex, Cursor, Antigravity, Gemini CLI, OpenCode, Windsurf, Zed, OpenClaw, and Hermes.</p>
-                    </div>
+                <div class="cell">
+                    <div class="cell-kicker">MODEL CONTEXT PROTOCOL</div>
+                    <h3>Every AI harness</h3>
+                    <p>Claude Code, Codex, Cursor, Antigravity, Gemini CLI, OpenCode, Windsurf, Zed, OpenClaw, and Hermes.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- WHO THIS IS FOR -->
-    <section class="section section-opaque">
+    <section class="cta-band">
         <div class="container">
-            <div class="section-header">
-                <h2>Who this is for</h2>
-            </div>
-            <div class="audience-grid">
-                <div class="audience-card">
-                    <div class="card-label">Founders &amp; Small Teams</div>
-                    <h3>Turn AI sessions into compounding assets</h3>
-                    <p>Stop losing sharp architecture decisions, research, and workflows every time a session ends. Build a clean plain-text knowledge base and persistent PLUR memory that force-multiply every AI tool your team opens.</p>
-                </div>
-                <div class="audience-card">
-                    <div class="card-label">Product Builders</div>
-                    <h3>Embed proven agent infrastructure</h3>
-                    <p>Skip months of debugging concurrent task ledgers, policy gates, lease fencing, and cross-session memory. Embed <code>datacore-core</code> (Python 3.11+, MIT) and PLUR directly into your own product.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- FOOTER CTA -->
-    <section class="section cta">
-        <div class="container">
-            <h2>Own your knowledge. Multiply your work.</h2>
-            <p>Install Datacore yourself in two minutes, or reach out if you want help setting it up or embedding it.</p>
-            <div style="display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;">
+            <h2>Do more. Work less. 10x yourself.</h2>
+            <p>Install Datacore yourself in two minutes, or reach out if you want help wiring your team or product.</p>
+            <div class="actions" style="justify-content: center;">
                 <a href="mailto:hello@datacore.one" class="btn btn-primary" onclick="posthog.capture('services_footer_contact')">Get in touch</a>
-                <a href="index.html#install" class="btn btn-secondary" onclick="posthog.capture('services_footer_install')">Install Datacore</a>
-                <a href="architecture.html" class="btn btn-secondary">v3 Architecture</a>
+                <a href="index.html#install" class="btn btn-ghost" onclick="posthog.capture('services_footer_install')">Install Datacore</a>
+                <a href="architecture.html" class="btn btn-ghost">v3 Architecture</a>
             </div>
         </div>
     </section>
 
     <footer>
         <div class="container">
-            <div class="footer-line">
-                <a href="index.html">Home</a>
-                <span>&middot;</span>
-                <a href="https://github.com/datacore-one" target="_blank" rel="noopener">GitHub</a>
-                <span>&middot;</span>
-                <a href="architecture.html">Architecture</a>
-                <span>&middot;</span>
-                <a href="https://plur.ai" target="_blank" rel="noopener">PLUR Memory</a>
-                <span>&middot;</span>
-                <a href="https://plur.ai/spec.html" target="_blank" rel="noopener">Engram Spec</a>
-                <span>&middot;</span>
-                <a href="https://fairdatasociety.org" target="_blank" rel="noopener">Fair Data Society</a>
+            <div class="footer-inner">
+                <div class="footer-links">
+                    <a href="index.html">Home</a>
+                    <a href="features.html">Features</a>
+                    <a href="architecture.html">Architecture</a>
+                    <a href="https://github.com/datacore-one" target="_blank" rel="noopener">GitHub</a>
+                    <a href="https://plur.ai" target="_blank" rel="noopener">PLUR Memory</a>
+                    <a href="https://plur.ai/spec.html" target="_blank" rel="noopener">Engram Spec</a>
+                    <a href="https://fairdatasociety.org" target="_blank" rel="noopener">Fair Data Society</a>
+                </div>
+                <div class="footer-note">Free &middot; MIT &middot; Local-only &middot; Powered by Datacore</div>
             </div>
-            <p class="footer-tagline">Free. Open source (MIT). Local-only. Self-sovereign.</p>
-            <p class="footer-powered">Created and powered by Datacore</p>
         </div>
     </footer>
 
     <script>
-    // Theme toggle
     (function() {
         const toggle = document.getElementById('theme-toggle');
         const html = document.documentElement;
-
-        const savedTheme = localStorage.getItem('datacore-theme');
-        const systemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-
-        if (savedTheme) {
-            html.setAttribute('data-theme', savedTheme);
-        } else if (!systemPrefersDark) {
-            html.setAttribute('data-theme', 'light');
-        }
-
+        const saved = localStorage.getItem('datacore-theme');
+        if (saved) html.setAttribute('data-theme', saved);
+        else if (!window.matchMedia('(prefers-color-scheme: dark)').matches) html.setAttribute('data-theme', 'light');
         toggle.addEventListener('click', () => {
-            const current = html.getAttribute('data-theme');
-            const next = current === 'light' ? 'dark' : 'light';
+            const next = html.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
             html.setAttribute('data-theme', next);
             localStorage.setItem('datacore-theme', next);
         });
-
-        window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', (e) => {
-            if (!localStorage.getItem('datacore-theme')) {
-                html.setAttribute('data-theme', e.matches ? 'dark' : 'light');
-            }
-        });
     })();
-
-    // Mobile menu toggle
     (function() {
-        const menuToggle = document.getElementById('menu-toggle');
-        const navLinks = document.getElementById('nav-links');
-        if (!menuToggle || !navLinks) return;
-        menuToggle.addEventListener('click', () => {
-            menuToggle.classList.toggle('active');
-            navLinks.classList.toggle('mobile-open');
-            document.body.style.overflow = navLinks.classList.contains('mobile-open') ? 'hidden' : '';
+        const btn = document.getElementById('menu-toggle');
+        const nav = document.getElementById('nav-links');
+        if (!btn || !nav) return;
+        btn.addEventListener('click', () => {
+            btn.classList.toggle('active');
+            nav.classList.toggle('mobile-open');
+            document.body.style.overflow = nav.classList.contains('mobile-open') ? 'hidden' : '';
         });
-        navLinks.querySelectorAll('a').forEach(link => {
-            link.addEventListener('click', () => {
-                menuToggle.classList.remove('active');
-                navLinks.classList.remove('mobile-open');
-                document.body.style.overflow = '';
-            });
-        });
+        nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+            btn.classList.remove('active');
+            nav.classList.remove('mobile-open');
+            document.body.style.overflow = '';
+        }));
     })();
-
     </script>
 </body>
 </html>
