@@ -16,7 +16,7 @@ Datacore ships with **PLUR** (`@plur-ai/mcp`) as its default persistent memory e
 Why PLUR is separate from Datacore knowledge:
 - **Datacore** manages explicit plain-text knowledge (decisions, architecture specs, literature syntheses, project context in Markdown and Git) plus task orchestration and guardrails.
 - **PLUR** manages operational memory: atomic YAML engrams distilled from session corrections and preferences, recalled automatically via local hybrid search (no external API calls) across Claude Code, Codex, Cursor, Antigravity, Gemini CLI, OpenCode, Windsurf, Zed, OpenClaw, and Hermes.
-- Every correction makes the system sharper, for good — replacing bloated static `CLAUDE.md` / `AGENTS.md` instruction files that degrade model attention.
+- Every correction makes the system sharper, for good — working alongside scoped workspace context files so operational rules stay dynamic, inspectable, and portable across every AI harness.
 
 ## Architecture (v3.0)
 

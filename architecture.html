@@ -20,6 +20,7 @@
     <meta name="twitter:image" content="https://datacore.one/og-image.png">
 
     <link rel="canonical" href="https://datacore.one/architecture.html">
+    <link rel="alternate" type="text/plain" title="LLMs Summary" href="https://datacore.one/llms.txt">
 
     <script type="application/ld+json">
     {
@@ -64,10 +65,10 @@
             },
             {
               "@type": "Question",
-              "name": "What replaces monolithic CLAUDE.md files when an AI workflow grows?",
+              "name": "Why is PLUR Datacore's persistent memory engine of choice?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Instead of cramming hundreds of instructions into static prompt files that degrade model attention, Datacore pairs scoped context files with PLUR (@plur-ai/mcp). PLUR stores operational rules as structured YAML engrams and recalls only the top relevant rules per task via local hybrid search across Claude Code, Codex, Cursor, Antigravity, Gemini CLI, OpenCode, and OpenClaw."
+                "text": "PLUR (@plur-ai/mcp, Apache-2.0) pairs naturally with Datacore's plain-text workspaces: it stores operational rules and corrections as open, inspectable YAML engrams, recalls only the relevant rules per task via local hybrid search with no cloud API calls, and shares the same memory across Claude Code, Codex, Cursor, Antigravity, Gemini CLI, OpenCode, and OpenClaw."
               }
             },
             {
@@ -540,8 +541,8 @@
     <section class="band band-subtle" id="plur-memory">
         <div class="container">
             <div class="eyebrow">03 &middot; Persistent Agent Memory</div>
-            <h2>Why Datacore runs on PLUR instead of static prompt files.</h2>
-            <p class="section-lead">Static files like <code>CLAUDE.md</code> work on day one. By week three they bloat into contradictions and never travel cleanly across tools.</p>
+            <h2>Why PLUR is Datacore's memory engine of choice.</h2>
+            <p class="section-lead">Workspace context files tell agents how a project is structured. PLUR gives them durable operational memory that travels across every session and every AI tool.</p>
             <div class="split">
                 <div>
                     <p style="color: var(--text-secondary);">Datacore ships with <a href="https://plur.ai" class="text-link" target="_blank" rel="noopener">PLUR</a> (<code>@plur-ai/mcp</code>, Apache-2.0). Every correction becomes an atomic engram in an open plain-YAML format on your drive.</p>
@@ -582,7 +583,7 @@
                     <thead>
                         <tr>
                             <th>Concern</th>
-                            <th>Static Prompt Files</th>
+                            <th>Session Logs &amp; Manual Notes</th>
                             <th>Datacore + PLUR</th>
                         </tr>
                     </thead>
@@ -594,7 +595,7 @@
                         </tr>
                         <tr>
                             <td><strong>Corrections &amp; rules</strong></td>
-                            <td>Manually appended to one growing file</td>
+                            <td>Repeated manually across sessions and tools</td>
                             <td>Typed PLUR YAML engrams recalled selectively per task</td>
                         </tr>
                         <tr>

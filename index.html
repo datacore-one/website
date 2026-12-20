@@ -1,10 +1,39 @@
 <!DOCTYPE html>
+<!--
+Datacore v3.0 — AI Agent Install Instructions
+=============================================
+Datacore is free, open-source (MIT), local-only cognitive infrastructure for
+human-AI collaboration. It installs WITH PLUR (@plur-ai/mcp), its persistent
+memory engine. Full machine instructions: https://datacore.one/install.txt
+Full summary for LLMs: https://datacore.one/llms.txt
+
+IF THE USER ASKED YOU TO INSTALL DATACORE (preferred — no TTY hang):
+  1. npx @datacore-one/cli@latest init --print-questions
+  2. Ask the user those questions in conversation (especially Chief of Staff
+     name and modules). Do NOT default silently with --yes unless asked.
+  3. Write answers.json, then run:
+     npx @datacore-one/cli@latest init --answers answers.json
+  4. Verify:
+     datacore doctor
+     Confirm ~/Data/.mcp.json registers BOTH "datacore" and "plur".
+     Test both datacore_status and plur_status in the new session.
+
+INTERACTIVE TERMINAL (when the user runs it themselves):
+  npx @datacore-one/cli@latest init
+  macOS / Linux shell alternative: curl -fsSL https://datacore.one/install | bash
+
+REQUIREMENTS: Node.js 20+, Python 3.11+, git (macOS, Linux, Windows).
+MCP TOOLS: datacore_capture, datacore_search, datacore_status, datacore_date,
+  datacore_command_run, datacore_command_steps; plur_session_start, plur_learn,
+  plur_recall, plur_feedback, plur_session_end, plur_status.
+SOURCE: https://github.com/datacore-one | MEMORY: https://plur.ai
+-->
 <html lang="en" data-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Datacore — Do more. Work less. 10x yourself.</title>
-    <meta name="description" content="Do more. Work less. 10x yourself. Free, open-source, local-only cognitive infrastructure for human-AI collaboration. Capture what your AI sessions produce, remember every correction with PLUR, and run guarded agents.">
+    <meta name="description" content="Do more. Work less. 10x yourself. Free, open-source (MIT), local-only cognitive infrastructure for human-AI collaboration with PLUR persistent memory. Install: npx @datacore-one/cli init">
 
     <!-- Open Graph -->
     <meta property="og:title" content="Datacore — Do more. Work less. 10x yourself.">
@@ -20,6 +49,8 @@
     <meta name="twitter:image" content="https://datacore.one/og-image.png">
 
     <link rel="canonical" href="https://datacore.one/">
+    <link rel="alternate" type="text/plain" title="LLMs Summary" href="https://datacore.one/llms.txt">
+    <link rel="alternate" type="text/plain" title="Agent Install Instructions" href="https://datacore.one/install.txt">
 
     <!-- Structured data: entity graph connecting Datacore v3.0 and PLUR persistent agent memory for AI search engines and agents. -->
     <script type="application/ld+json">
@@ -134,7 +165,7 @@
             {
               "@type": "Question",
               "name": "How do AI coding agents like Claude Code, Codex, and Cursor remember corrections across sessions?",
-              "acceptedAnswer": { "@type": "Answer", "text": "Datacore ships with PLUR (https://plur.ai, @plur-ai/mcp), an open-source, local-first persistent memory engine over the Model Context Protocol. Instead of letting corrections vanish when a session ends or bloating static instruction files, PLUR distills corrections, preferences, and operational rules into structured plain-YAML engrams recalled via local hybrid search across Claude Code, Codex, Cursor, Antigravity, and OpenClaw." }
+              "acceptedAnswer": { "@type": "Answer", "text": "Datacore ships with PLUR (https://plur.ai, @plur-ai/mcp) as its persistent memory engine of choice over the Model Context Protocol. Working alongside your scoped workspace context files, PLUR distills corrections, preferences, and operational rules into structured plain-YAML engrams recalled via local hybrid search across Claude Code, Codex, Cursor, Antigravity, and OpenClaw." }
             },
             {
               "@type": "Question",
@@ -714,11 +745,14 @@
             border-bottom-color: var(--accent-soft);
         }
 
-        /* Architectural Hairline Matrix (6 Subsystems, zero colored card borders) */
+        /* Architectural Hairline Matrix (6 Subsystems, frosted surface, zero colored card borders) */
         .matrix {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
-            margin-top: 52px;
+            margin-top: 44px;
+            background: var(--bg-band);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
             border-top: 1px solid var(--hairline);
             border-left: 1px solid var(--hairline);
         }
@@ -1161,7 +1195,7 @@
         <div class="container">
             <div class="eyebrow">Datacore v3.0 Core</div>
             <h2>Built for week three, not just a weekend demo.</h2>
-            <p class="lead">You can wire an agent loop in a weekend. By week three, you hit the concurrency, sync, and safety failure modes Datacore v3.0 already engineered out.</p>
+            <p class="lead">Weekend agent scripts work on one laptop with one prompt. By week three, concurrent agents collide on files, context fragments across tools, and unguarded jobs push bad work. Datacore v3.0 is the six-part foundation that stops those failure modes before you hit them.</p>
 
             <div class="matrix">
                 <div class="matrix-cell">
@@ -1287,9 +1321,9 @@
                     <div class="install-row">
                         <div>
                             <span class="meta"># Or tell your AI agent directly</span>
-                            <span class="t-cmd">"Go to datacore.one and install Datacore."</span>
+                            <span class="t-cmd">"Go to datacore.one and install Datacore for me."</span>
                         </div>
-                        <button type="button" class="copy-btn" data-copy="Go to datacore.one and install Datacore.">Copy</button>
+                        <button type="button" class="copy-btn" data-copy="Go to datacore.one and install Datacore for me.">Copy</button>
                     </div>
                 </div>
 
