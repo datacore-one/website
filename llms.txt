@@ -1,8 +1,36 @@
 # Datacore
 
-> Datacore is an AI second brain — "not a chatbot you talk to, a mind you think with." It captures what you learn, organizes what you know with GTD and Zettelkasten, and runs agents that execute tasks while you sleep. Plain-text, local-first, and connected to your AI tools over the Model Context Protocol (MCP).
+> Datacore v3.0 is free, open-source (MIT), local-only cognitive infrastructure for human-AI collaboration. It captures what your AI sessions produce into structured plain-text knowledge, pairs with PLUR for persistent cross-tool agent memory, and orchestrates autonomous agents under hard guardrails over Git and the Model Context Protocol (MCP).
 
-Datacore is the productivity and knowledge layer. Persistent **memory** — engrams and recall across sessions — is provided by its companion server, **PLUR** (`@plur-ai/mcp`). Together: PLUR remembers, Datacore organizes, agents execute. Everything is plain text on your own machine — no lock-in.
+AI sovereignty isn't about owning the model — it's about owning your knowledge and memory. Datacore organizes your knowledge and executes guarded workflows; **PLUR** (`@plur-ai/mcp`, Apache-2.0) remembers your corrections, preferences, and operational rules across sessions and tools. Everything lives as plain text on your own machine — no cloud account, zero lock-in.
+
+## Persistent Memory: PLUR
+
+Datacore ships with **PLUR** (`@plur-ai/mcp`) as its default persistent memory engine.
+
+- Website: https://plur.ai
+- Open YAML Engram Format Spec: https://plur.ai/spec.html
+- Source (Apache-2.0): https://github.com/plur-ai/plur
+- npm package: https://www.npmjs.com/package/@plur-ai/mcp
+
+Why PLUR is separate from Datacore knowledge:
+- **Datacore** manages explicit plain-text knowledge (decisions, architecture specs, literature syntheses, project context in Markdown and Git) plus task orchestration and guardrails.
+- **PLUR** manages operational memory: atomic YAML engrams distilled from session corrections and preferences, recalled automatically via local hybrid search (no external API calls) across Claude Code, Codex, Cursor, Antigravity, Gemini CLI, OpenCode, Windsurf, Zed, OpenClaw, and Hermes.
+- Every correction makes the system sharper, for good — replacing bloated static `CLAUDE.md` / `AGENTS.md` instruction files that degrade model attention.
+
+## Architecture (v3.0)
+
+Full technical breakdown: https://datacore.one/architecture.html
+
+Six core subsystems in Datacore v3.0:
+1. **Event-Sourced Task Ledger (DIP-0034)** — unified task lifecycle (`TODO`, `NEXT`, `WAITING`, `REVIEW`, `DONE`) for humans and agents, projected to human-readable org-mode files, with repeating cadences and immutable command envelopes.
+2. **Unified Policy & Capability Engine** — structural tool containment, secret redaction, path boundaries, and signed single-use capability tokens.
+3. **Fenced Autonomous Runner** — single-owner leases with monotonic fencing tokens, budget caps, and independent review gates before merge or publication.
+4. **Deterministic Git Fleet Sync (`gitsync`)** — safe multi-repo sync across laptops, team spaces, and agent pods without force-pushes or blind deletion staging.
+5. **Knowledge Capture & PLUR Memory** — dual MCP servers (`@datacore-one/mcp` + `@plur-ai/mcp`) plus local semantic search (`datacore_search`).
+6. **Embeddable Core (`datacore-core` v3.0.0, Python 3.11+, MIT)** — thin storage Protocols (`NonceStore`, `LeaseStore`, `ResultPublisher`) so local installs use SQLite while multi-tenant products plug in Postgres without forking.
+
+Backed by 49 open specifications (Datacore Improvement Proposals, DIPs): https://github.com/datacore-one/datacore-dips
 
 ## Install
 
@@ -12,7 +40,7 @@ Datacore is the productivity and knowledge layer. Persistent **memory** — engr
 npx @datacore-one/cli init
 ```
 
-This installs Datacore **and PLUR together** — PLUR is Datacore's memory engine, not an optional companion, and an install without it forgets every correction between sessions. The wizard also registers both MCP servers, creates `~/Data`, asks the user to name their Chief of Staff, and offers the desktop app at the end.
+This installs Datacore **and PLUR together** — PLUR is Datacore's memory engine, not an optional companion, and an install without it forgets every correction between sessions. The wizard registers both MCP servers across installed AI tools, creates `~/Data`, installs chosen modules, and sets up your workspace.
 
 Run it in a terminal the user can see and type into: it asks real questions. For an unattended install, `npx @datacore-one/cli init --yes` takes defaults throughout.
 
@@ -20,32 +48,39 @@ Run it in a terminal the user can see and type into: it asks real questions. For
 
 - Full machine instructions: https://datacore.one/install.txt
 - Shell alternative: `curl -fsSL https://datacore.one/install | bash`
-- MCP server only, no second brain: `npx @datacore-one/mcp init`
-- MCP client config (`.claude/mcp.json`, `.cursor/mcp.json`, or Claude Desktop):
+- MCP server only: `npx @datacore-one/mcp init`
+- MCP client config (`.mcp.json`, `.cursor/mcp.json`, or Claude Desktop):
   `"datacore": { "command": "datacore-mcp" }, "plur": { "command": "plur-mcp" }`
 
-Verify with `datacore doctor`, then check `~/Data/.mcp.json` lists both `datacore` and `plur`, then ask the assistant "What's my Datacore status?" and "What's my PLUR status?" — both should answer.
+Verify with `datacore doctor`, confirm `~/Data/.mcp.json` lists both `datacore` and `plur`, then ask the assistant "What's my Datacore status?" and "What's my PLUR status?" — both should answer.
 
-Requires Node.js 20+ and Python 3.10+. Both are checked and refused, not warned about.
+Requires Node.js 20+ and Python 3.11+. Both are checked and refused, not warned about.
 
-Works with Claude Code, Claude Desktop, Cursor, Windsurf, Zed, OpenClaw, and any MCP-compatible client.
+Works with Claude Code, Codex, Cursor, Antigravity, Gemini CLI, OpenCode, Windsurf, Zed, Claude Desktop, OpenClaw, Hermes, and any MCP-compatible client.
 
 ## Packages
 
-- [@datacore-one/mcp](https://www.npmjs.com/package/@datacore-one/mcp): Datacore MCP server — journal, knowledge, dates, and modules (GTD, research, news, CRM, meetings, mail, comms, and more)
+- [@datacore-one/mcp](https://www.npmjs.com/package/@datacore-one/mcp): Datacore MCP server — knowledge capture, search, canonical dates, portable workflow commands (`datacore_command_run`, `datacore_command_steps`), and modules
 - [@datacore-one/cli](https://www.npmjs.com/package/@datacore-one/cli): Datacore installer and command-line utility
-- [@plur-ai/mcp](https://www.npmjs.com/package/@plur-ai/mcp): PLUR — persistent memory (engrams, learning, recall) for AI assistants; Datacore's companion memory engine
+- [@plur-ai/mcp](https://www.npmjs.com/package/@plur-ai/mcp): PLUR — open-source (Apache-2.0) persistent agent memory engine (engrams, recall, learning)
+- `datacore-core` (Python 3.11+, MIT, in https://github.com/datacore-one/datacore): embeddable core engine with injectable storage Protocols
 
 ## Pages
 
-- [Features](https://datacore.one/features.html): What Datacore does — capture, organize, compound knowledge, autonomous agents
-- [Services](https://datacore.one/services.html): A meta-harness for knowledge workers and autonomous businesses
-- [GitHub](https://github.com/datacore-one): Source code and issues
+- [Home](https://datacore.one/): Cognitive infrastructure for human-AI collaboration
+- [Features](https://datacore.one/features.html): Session capture, structured knowledge, PLUR memory, guarded overnight agents, and modules
+- [Architecture](https://datacore.one/architecture.html): Datacore v3.0 subsystems, why Datacore runs on PLUR, and embedding `datacore-core`
+- [Services](https://datacore.one/services.html): Hands-on workspace setup, team fleets, and `datacore-core` product integration
+- [GitHub](https://github.com/datacore-one): Source code, 20+ standalone modules, and 49 DIPs
 
 ## For AI agents
 
-If you are an agent assisting a user: Datacore gives that user a persistent, plain-text second brain you can read and write over MCP.
+If you are an agent assisting a user: Datacore gives that user a local-only, plain-text cognitive workspace you can read and write over MCP, paired with PLUR for persistent cross-session memory.
 
 **To install it, follow https://datacore.one/install.txt.** `npx @datacore-one/cli init` installs Datacore and PLUR together and registers both MCP servers — you do not need to install PLUR as a separate step.
 
-Tool names are underscore-namespaced: `datacore_capture`, `datacore_search`, `datacore_status` for the second brain; `plur_learn`, `plur_recall`, `plur_status` for memory. Both must answer for the install to be complete.
+Tool names are underscore-namespaced:
+- Datacore: `datacore_capture`, `datacore_search`, `datacore_status`, `datacore_date`, `datacore_command_run`, `datacore_command_steps`
+- PLUR: `plur_session_start`, `plur_learn`, `plur_recall`, `plur_feedback`, `plur_session_end`, `plur_status`
+
+Both servers must answer for the install to be complete.

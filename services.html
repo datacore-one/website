@@ -3,21 +3,39 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Services - Datacore | Your Second Brain, Built For You</title>
-    <meta name="description" content="A meta-harness for knowledge workers and autonomous businesses. We turn scattered knowledge into a system that remembers, organizes, and works while you sleep.">
+    <title>Services — Datacore | Cognitive Infrastructure &amp; Integration</title>
+    <meta name="description" content="Hands-on Datacore v3.0 setup, knowledge migration, PLUR persistent memory wiring, and datacore-core product embedding for founders, operators, and AI-first teams.">
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Services - Datacore | Your Second Brain, Built For You">
-    <meta property="og:description" content="A meta-harness for knowledge workers and autonomous businesses. We turn scattered knowledge into a system that remembers, organizes, and works while you sleep.">
+    <meta property="og:title" content="Services — Datacore | Cognitive Infrastructure &amp; Integration">
+    <meta property="og:description" content="Hands-on Datacore v3.0 setup, knowledge migration, PLUR persistent memory wiring, and datacore-core product embedding.">
     <meta property="og:url" content="https://datacore.one/services.html">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://datacore.one/og-image.png">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Services - Datacore | Your Second Brain, Built For You">
-    <meta name="twitter:description" content="A meta-harness for knowledge workers and autonomous businesses. We turn scattered knowledge into a system that remembers, organizes, and works while you sleep.">
+    <meta name="twitter:title" content="Services — Datacore | Cognitive Infrastructure &amp; Integration">
+    <meta name="twitter:description" content="Hands-on Datacore v3.0 setup, PLUR persistent memory, and datacore-core embedding for solo operators, small teams, and product builders.">
     <meta name="twitter:image" content="https://datacore.one/og-image.png">
+
+    <link rel="canonical" href="https://datacore.one/services.html">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": "https://datacore.one/services.html#page",
+      "url": "https://datacore.one/services.html",
+      "name": "Datacore Services — Setup, Team Spaces & datacore-core Integration",
+      "description": "Done-for-you Datacore v3.0 workspace setup, knowledge ingestion, PLUR memory integration, and datacore-core embedding support.",
+      "about": [
+        { "@id": "https://datacore.one/#app" },
+        { "@id": "https://plur.ai/#software" }
+      ],
+      "isPartOf": { "@id": "https://datacore.one/#website" }
+    }
+    </script>
 
     <!-- PostHog Analytics -->
     <script src="https://eu-assets.i.posthog.com/static/array.js"></script>
@@ -812,10 +830,10 @@
             <a href="index.html" class="logo">data<span>core</span></a>
             <div class="nav-links" id="nav-links">
                 <a href="features.html">Features</a>
-                <a href="services.html" style="color: var(--text-primary);">Services</a>
+                <a href="architecture.html">Architecture</a>
                 <a href="index.html#modules">Modules</a>
-                <a href="index.html#philosophy">Philosophy</a>
-                <a href="app.html">App</a>
+                <a href="index.html#embed">Embed</a>
+                <a href="services.html" style="color: var(--text-primary);">Services</a>
                 <a href="index.html#install" class="btn btn-primary">Install</a>
             </div>
             <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">
@@ -830,13 +848,13 @@
     <section class="hero">
         <div class="container">
             <div class="hero-content">
-                <span class="hero-badge">Services</span>
-                <h1>Your second brain.<br><span class="highlight">Built for you.</span></h1>
-                <p class="subtitle">A meta-harness for knowledge workers and autonomous businesses.</p>
-                <p class="description">You have years of knowledge scattered across Slack, Drive, email, and call transcripts. We turn it into a system that remembers, organizes, and works while you sleep.</p>
+                <span class="hero-badge">Services &amp; Integration</span>
+                <h1>Cognitive infrastructure.<br><span class="highlight">Built with you.</span></h1>
+                <p class="subtitle">For technical founders, solo operators, small AI-first teams, and product builders.</p>
+                <p class="description">Datacore is free and open source (MIT) to install yourself. When you want scattered company knowledge migrated cleanly, a team workspace wired with PLUR persistent memory, or help embedding <code>datacore-core</code> into your product, we build it with you.</p>
                 <div class="hero-buttons">
                     <a href="mailto:hello@datacore.one" class="btn btn-primary" onclick="posthog.capture('services_hero_contact')">Get in touch</a>
-                    <a href="https://github.com/datacore-one/datacore" class="btn btn-secondary" target="_blank" rel="noopener" onclick="posthog.capture('services_hero_install')">Install it yourself</a>
+                    <a href="index.html#install" class="btn btn-secondary" onclick="posthog.capture('services_hero_install')">Install it yourself</a>
                 </div>
             </div>
         </div>
@@ -846,48 +864,48 @@
     <section class="section">
         <div class="container">
             <div class="section-header">
-                <h2>Do more. Work less.</h2>
-                <p>Three tiers, each building on the last. Start where it makes sense, grow as you need.</p>
+                <h2>Three ways we help.</h2>
+                <p>Everything runs locally on your own infrastructure in plain text and Git. Zero vendor lock-in.</p>
             </div>
             <div class="tiers-grid">
                 <div class="tier-card">
-                    <div class="tier-label">Tier 1</div>
-                    <h3>Knowledge Vault</h3>
-                    <p class="tier-best-for">Best for solo creators and researchers</p>
+                    <div class="tier-label">Track 1</div>
+                    <h3>Operator Workspace</h3>
+                    <p class="tier-best-for">Best for technical founders and solo operators</p>
                     <ul class="tier-features">
-                        <li><span class="check">&#10003;</span> Spaces configured to your workflow</li>
-                        <li><span class="check">&#10003;</span> Existing data ingested and organized</li>
-                        <li><span class="check">&#10003;</span> Semantic search across everything</li>
-                        <li><span class="check">&#10003;</span> Weekly health checks</li>
-                        <li><span class="check">&#10003;</span> Walkthrough session</li>
+                        <li><span class="check">&#10003;</span> Spaces structured around your active ventures</li>
+                        <li><span class="check">&#10003;</span> Existing notes, docs, and research ingested cleanly</li>
+                        <li><span class="check">&#10003;</span> PLUR persistent memory wired across your AI tools</li>
+                        <li><span class="check">&#10003;</span> Getting Things Done (GTD) ledger &amp; session capture</li>
+                        <li><span class="check">&#10003;</span> Hands-on walkthrough session</li>
                     </ul>
                 </div>
                 <div class="tier-card">
-                    <div class="tier-label">Tier 2</div>
-                    <h3>Productivity System</h3>
-                    <p class="tier-best-for">Best for consultants and freelancers</p>
+                    <div class="tier-label">Track 2</div>
+                    <h3>Team &amp; Autonomous Fleet</h3>
+                    <p class="tier-best-for">Best for small AI-first teams (2&ndash;10 people)</p>
                     <ul class="tier-features">
-                        <li><span class="check">&#10003;</span> Everything in Knowledge Vault</li>
-                        <li><span class="check">&#10003;</span> GTD task management</li>
-                        <li><span class="check">&#10003;</span> AI inbox processing</li>
-                        <li><span class="check">&#10003;</span> Daily briefings and journals</li>
-                        <li><span class="check">&#10003;</span> AI-powered task execution</li>
+                        <li><span class="check">&#10003;</span> Isolated personal and shared Git spaces</li>
+                        <li><span class="check">&#10003;</span> Federated PLUR memory stores by team scope</li>
+                        <li><span class="check">&#10003;</span> Guarded overnight runner with policy &amp; review gates</li>
+                        <li><span class="check">&#10003;</span> Deterministic Git fleet sync across machines</li>
+                        <li><span class="check">&#10003;</span> Custom modules for your domain workflows</li>
                     </ul>
                 </div>
                 <div class="tier-card">
-                    <div class="tier-label">Tier 3</div>
-                    <h3>Autonomous Operations</h3>
-                    <p class="tier-best-for">Best for agencies running on autopilot</p>
+                    <div class="tier-label">Track 3</div>
+                    <h3>Embed <code>datacore-core</code></h3>
+                    <p class="tier-best-for">Best for teams building AI-native products</p>
                     <ul class="tier-features">
-                        <li><span class="check">&#10003;</span> Everything in Productivity System</li>
-                        <li><span class="check">&#10003;</span> Custom modules for your domain</li>
-                        <li><span class="check">&#10003;</span> Overnight autonomous processing</li>
-                        <li><span class="check">&#10003;</span> CRM and client intelligence</li>
-                        <li><span class="check">&#10003;</span> Ongoing tuning and new sources</li>
+                        <li><span class="check">&#10003;</span> Architecture &amp; integration of <code>datacore-core</code> v3.0</li>
+                        <li><span class="check">&#10003;</span> Postgres / multi-tenant Protocol adapters</li>
+                        <li><span class="check">&#10003;</span> Role manifests, capability guards &amp; lease fencing</li>
+                        <li><span class="check">&#10003;</span> PLUR persistent memory integration over MCP</li>
+                        <li><span class="check">&#10003;</span> Direct engineering support from the core maintainers</li>
                     </ul>
                 </div>
             </div>
-            <p style="text-align: center; color: var(--text-muted); font-size: 0.95rem; margin-top: 32px; font-style: italic;">A system that compounds.</p>
+            <p style="text-align: center; color: var(--text-muted); font-size: 0.95rem; margin-top: 32px; font-style: italic;">Clean data and durable memory that compound across every AI session.</p>
             <div class="tiers-cta">
                 <a href="mailto:hello@datacore.one" class="btn btn-primary" onclick="posthog.capture('services_tiers_contact')">Get in touch</a>
             </div>
@@ -903,23 +921,23 @@
             <div class="process-grid">
                 <div class="process-step">
                     <div class="process-number">1</div>
-                    <h3>Call</h3>
-                    <p>We learn your workflow, tools, and pain points. Understand what data matters and where it lives.</p>
+                    <h3>Scope</h3>
+                    <p>We map your workflows, repositories, AI tools, and what data actually drives your decisions.</p>
                 </div>
                 <div class="process-step">
                     <div class="process-number">2</div>
                     <h3>Build</h3>
-                    <p>We configure your spaces, ingest your data, set up your schema. Your system is ready in days, not months.</p>
+                    <p>We configure your spaces, migrate existing knowledge, wire PLUR memory, and set up guarded workflows &mdash; in days, not months.</p>
                 </div>
                 <div class="process-step">
                     <div class="process-number">3</div>
                     <h3>Handoff</h3>
-                    <p>You get a working system with a walkthrough session. Start using it immediately, ask anything.</p>
+                    <p>Everything lives in your own Git repos and local files. You get a working system plus a live walkthrough.</p>
                 </div>
                 <div class="process-step">
                     <div class="process-number">4</div>
-                    <h3>Grow</h3>
-                    <p>Optional retainer: ongoing ingestion, new sources, health checks, module additions. Your system gets smarter over time.</p>
+                    <h3>Extend</h3>
+                    <p>Optional ongoing advisory for custom modules, fleet tuning, or <code>datacore-core</code> product integration as you scale.</p>
                 </div>
             </div>
         </div>
@@ -935,42 +953,31 @@
                 <div class="stack-item">
                     <div class="stack-icon">&loz;</div>
                     <div>
-                        <h4>Open source</h4>
-                        <p>Fully open. Inspect, modify, extend. No vendor lock-in, ever. <a href="https://github.com/datacore-one/datacore" target="_blank" rel="noopener">View on GitHub</a></p>
+                        <h4>Free &amp; open source (MIT)</h4>
+                        <p>Fully open, backed by 49 open specifications (Datacore Improvement Proposals). Inspect, modify, fork, or embed with zero vendor lock-in. <a href="https://github.com/datacore-one/datacore" target="_blank" rel="noopener">View on GitHub</a></p>
                     </div>
                 </div>
                 <div class="stack-item">
                     <div class="stack-icon">&#9670;</div>
                     <div>
-                        <h4>Local-first</h4>
-                        <p>Your data stays on your machine. Nothing leaves unless you send it. Privacy by architecture, not policy.</p>
+                        <h4>Local-only &amp; plain text</h4>
+                        <p>Your knowledge stays on your machine in Markdown, YAML, and org-mode. No cloud accounts. Privacy by architecture, not policy.</p>
                     </div>
                 </div>
                 <div class="stack-item">
                     <div class="stack-icon">&#10047;</div>
                     <div>
-                        <h4>Persistent memory</h4>
-                        <p>Powered by PLUR &mdash; the system literally learns from corrections, preferences, and patterns. It gets smarter every session.</p>
+                        <h4>Persistent memory via PLUR</h4>
+                        <p>Powered by <a href="https://plur.ai" target="_blank" rel="noopener">PLUR</a> (Apache-2.0, open YAML format). Every correction makes your AI sharper &mdash; recalled locally across sessions with no cloud API calls.</p>
                     </div>
                 </div>
                 <div class="stack-item">
                     <div class="stack-icon">&gt;_</div>
                     <div>
-                        <h4>Works with Claude Code</h4>
-                        <p>Currently optimized for Claude Code. Desktop app coming soon for those who prefer a visual interface.</p>
+                        <h4>Works with every AI harness</h4>
+                        <p>Runs over the Model Context Protocol (MCP) and native adapters across Claude Code, Codex, Cursor, Antigravity, Gemini CLI, OpenCode, Windsurf, Zed, OpenClaw, and Hermes.</p>
                     </div>
                 </div>
-            </div>
-
-            <!-- Desktop App Waitlist -->
-            <div class="waitlist-box">
-                <h4>Desktop app coming soon</h4>
-                <p>A visual interface for Datacore. No terminal required. Join the waitlist to get early access.</p>
-                <div class="waitlist-form">
-                    <input type="email" id="waitlist-email" placeholder="you@example.com" aria-label="Email address">
-                    <button type="button" id="waitlist-submit">Join waitlist</button>
-                </div>
-                <p id="waitlist-success" style="display: none; color: var(--success); margin-top: 12px; margin-bottom: 0;">You're on the list. We'll be in touch.</p>
             </div>
         </div>
     </section>
@@ -983,14 +990,14 @@
             </div>
             <div class="audience-grid">
                 <div class="audience-card">
-                    <div class="card-label">Knowledge Workers</div>
-                    <h3>Researchers, writers, analysts</h3>
-                    <p>You read 50 articles a week and forget 49. Your second brain captures, connects, and resurfaces what matters &mdash; automatically. Stop re-finding things. Start building on what you already know.</p>
+                    <div class="card-label">Founders &amp; Small Teams</div>
+                    <h3>Turn AI sessions into compounding assets</h3>
+                    <p>Stop losing sharp architecture decisions, research, and workflows every time a session ends. Build a clean plain-text knowledge base and persistent PLUR memory that force-multiply every AI tool your team opens.</p>
                 </div>
                 <div class="audience-card">
-                    <div class="card-label">Agencies &amp; Consultants</div>
-                    <h3>Years of scattered client work</h3>
-                    <p>Competitive intel, client knowledge, content &mdash; organized into searchable vaults that get smarter over time. Your team's collective intelligence, compounding instead of disappearing.</p>
+                    <div class="card-label">Product Builders</div>
+                    <h3>Embed proven agent infrastructure</h3>
+                    <p>Skip months of debugging concurrent task ledgers, policy gates, lease fencing, and cross-session memory. Embed <code>datacore-core</code> (Python 3.11+, MIT) and PLUR directly into your own product.</p>
                 </div>
             </div>
         </div>
@@ -999,11 +1006,12 @@
     <!-- FOOTER CTA -->
     <section class="section cta">
         <div class="container">
-            <h2>Do more. Work less. 10x yourself.</h2>
-            <p>Your next AI session should already know everything your last one learned.</p>
+            <h2>Own your knowledge. Multiply your work.</h2>
+            <p>Install Datacore yourself in two minutes, or reach out if you want help setting it up or embedding it.</p>
             <div style="display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;">
                 <a href="mailto:hello@datacore.one" class="btn btn-primary" onclick="posthog.capture('services_footer_contact')">Get in touch</a>
-                <a href="https://github.com/datacore-one/datacore" class="btn btn-secondary" target="_blank" rel="noopener" onclick="posthog.capture('services_footer_install')">Install Datacore</a>
+                <a href="index.html#install" class="btn btn-secondary" onclick="posthog.capture('services_footer_install')">Install Datacore</a>
+                <a href="architecture.html" class="btn btn-secondary">v3 Architecture</a>
             </div>
         </div>
     </section>
@@ -1011,13 +1019,19 @@
     <footer>
         <div class="container">
             <div class="footer-line">
-                <a href="https://github.com/datacore-one">GitHub</a>
+                <a href="index.html">Home</a>
                 <span>&middot;</span>
-                <a href="https://plur.ai">PLUR Memory</a>
+                <a href="https://github.com/datacore-one" target="_blank" rel="noopener">GitHub</a>
+                <span>&middot;</span>
+                <a href="architecture.html">Architecture</a>
+                <span>&middot;</span>
+                <a href="https://plur.ai" target="_blank" rel="noopener">PLUR Memory</a>
+                <span>&middot;</span>
+                <a href="https://plur.ai/spec.html" target="_blank" rel="noopener">Engram Spec</a>
                 <span>&middot;</span>
                 <a href="https://fairdatasociety.org" target="_blank" rel="noopener">Fair Data Society</a>
             </div>
-            <p class="footer-tagline">Open source. Local-first. Self-sovereign.</p>
+            <p class="footer-tagline">Free. Open source (MIT). Local-only. Self-sovereign.</p>
             <p class="footer-powered">Created and powered by Datacore</p>
         </div>
     </footer>
@@ -1048,28 +1062,6 @@
             if (!localStorage.getItem('datacore-theme')) {
                 html.setAttribute('data-theme', e.matches ? 'dark' : 'light');
             }
-        });
-    })();
-
-    // Waitlist form
-    (function() {
-        const form = document.getElementById('waitlist-submit');
-        const input = document.getElementById('waitlist-email');
-        const success = document.getElementById('waitlist-success');
-
-        form.addEventListener('click', () => {
-            const email = input.value.trim();
-            if (!email || !email.includes('@')) return;
-
-            posthog.capture('services_desktop_waitlist', { email: email });
-            input.style.display = 'none';
-            form.style.display = 'none';
-            success.style.display = 'block';
-            input.parentElement.style.border = 'none';
-        });
-
-        input.addEventListener('keydown', (e) => {
-            if (e.key === 'Enter') form.click();
         });
     })();
 

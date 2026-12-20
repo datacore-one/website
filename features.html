@@ -3,21 +3,39 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Features - Datacore</title>
-    <meta name="description" content="AI infrastructure that learns, compounds, and works for you. Explore Datacore's features.">
+    <title>Features - Datacore | Cognitive Infrastructure for Human-AI Collaboration</title>
+    <meta name="description" content="Explore Datacore v3.0: capture what AI sessions produce into structured plain-text knowledge, remember every correction with PLUR persistent memory, and run guarded agents across every AI tool.">
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Features - Datacore">
-    <meta property="og:description" content="AI infrastructure that learns, compounds, and works for you. Explore Datacore's features.">
+    <meta property="og:title" content="Features - Datacore | Cognitive Infrastructure for Human-AI Collaboration">
+    <meta property="og:description" content="Capture AI session output into structured knowledge, remember every correction with PLUR, and run guarded agents across Claude Code, Codex, Cursor, Antigravity, and OpenClaw.">
     <meta property="og:url" content="https://datacore.one/features.html">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://datacore.one/og-image.png">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Features - Datacore">
-    <meta name="twitter:description" content="AI infrastructure that learns, compounds, and works for you. Explore Datacore's features.">
+    <meta name="twitter:title" content="Features - Datacore | Cognitive Infrastructure for Human-AI Collaboration">
+    <meta name="twitter:description" content="Local-only, free, open-source cognitive infrastructure for human-AI collaboration, paired with PLUR persistent memory.">
     <meta name="twitter:image" content="https://datacore.one/og-image.png">
+
+    <link rel="canonical" href="https://datacore.one/features.html">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": "https://datacore.one/features.html#page",
+      "url": "https://datacore.one/features.html",
+      "name": "Datacore Features — Cognitive Infrastructure & PLUR Persistent Memory",
+      "description": "How Datacore v3.0 captures AI session outputs into structured plain-text knowledge, remembers corrections across sessions and tools with PLUR (@plur-ai/mcp), and runs guarded autonomous workflows.",
+      "about": [
+        { "@id": "https://datacore.one/#app" },
+        { "@id": "https://plur.ai/#software" }
+      ],
+      "isPartOf": { "@id": "https://datacore.one/#website" }
+    }
+    </script>
 
     <!-- PostHog Analytics -->
     <script src="https://eu-assets.i.posthog.com/static/array.js"></script>
@@ -1080,13 +1098,13 @@
             <a href="index.html" class="logo">data<span>core</span></a>
             <div class="nav-links" id="nav-links">
                 <a href="index.html">Home</a>
+                <a href="architecture.html">Architecture</a>
                 <a href="services.html">Services</a>
                 <a href="#different">Differentiators</a>
                 <a href="#workflow">Workflow</a>
                 <a href="#works-with">Works With</a>
-                <a href="#network">Network</a>
+                <a href="#how-it-learns">PLUR Memory</a>
                 <a href="#extend">Modules</a>
-                <a href="app.html">App</a>
                 <a href="#get-started" class="btn btn-primary">Install</a>
             </div>
             <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">
@@ -1108,9 +1126,9 @@
         <a href="#different">Differentiators</a>
         <a href="#workflow">Workflow</a>
         <a href="#works-with">Works With</a>
-        <a href="#how-it-learns">Science</a>
-        <a href="#network">Network</a>
-        <a href="#extend">Extend</a>
+        <a href="#how-it-learns">Memory &amp; PLUR</a>
+        <a href="#scale">Scale</a>
+        <a href="#extend">Modules</a>
         <a href="#get-started">Start</a>
     </nav>
 
@@ -1122,10 +1140,10 @@
                 <div class="hero-content">
                     <div class="hero-badge">
                         <span class="dot"></span>
-                        AI second brain
+                        Cognitive Infrastructure &middot; v3.0 &middot; MIT
                     </div>
                     <h1>Every AI session starts from zero.<br>This one <span class="highlight">doesn't</span>.</h1>
-                    <p class="subtitle">Datacore gives your AI a memory it keeps &mdash; across sessions, across tools, across time. One install. Every session smarter than the last.</p>
+                    <p class="subtitle">Datacore captures what your AI sessions produce into structured plain-text knowledge, pairs with <a href="https://plur.ai" style="color: var(--accent); text-decoration: none;">PLUR</a> so every correction sticks across sessions and tools, and runs guarded agents on your own machine.</p>
                 </div>
             </div>
         </section>
@@ -1141,17 +1159,17 @@
                 </div>
                 <div class="comparison-split">
                     <div class="comparison-panel comparison-before">
-                        <div class="comparison-label">Every other AI tool</div>
+                        <div class="comparison-label">Without cognitive infrastructure</div>
                         <div class="comparison-text">
                             "Hi! How can I help you today?"<br><br>
-                            Starting from zero. Again. You explain your project, your preferences, your context. Every. Single. Session.
+                            Starting from zero. Again. The decisions and research from yesterday's session are buried in logs, and you repeat the same constraints and preferences every single session.
                         </div>
                     </div>
                     <div class="comparison-panel comparison-after">
-                        <div class="comparison-label">With Datacore</div>
+                        <div class="comparison-label">With Datacore + PLUR</div>
                         <div class="comparison-text">
-                            "Good morning. Your board deck is priority &mdash; I've drafted 3 slides based on yesterday's strategy work. The competitive research you requested is ready."<br><br>
-                            It knows your work. Because it was here yesterday.
+                            "Good morning. Yesterday's pricing architecture is linked in your knowledge base, your overnight research finished and passed review, and two decisions are waiting in your queue."<br><br>
+                            Clean, curated knowledge plus durable operational memory &mdash; across every AI tool you open.
                         </div>
                     </div>
                 </div>
@@ -1166,23 +1184,23 @@
                 </div>
                 <div class="diff-grid">
                     <div class="diff-card">
-                        <h3>You explain your project once.</h3>
-                        <p>A month later, your AI surfaces that exact insight in the meeting where you need it. Not because it has a chat history - because it learned your preferences, your project context, your communication style as structured knowledge that compounds with every session.</p>
+                        <h3>Good AI output compounds instead of vanishing.</h3>
+                        <p>Every working session produces real assets: decisions, research syntheses, specs, and audits. Datacore captures them into linked plain-text files you own, while PLUR turns your corrections into operational engrams &mdash; so good data force-multiplies every AI session that follows.</p>
                     </div>
                     <div class="diff-card">
-                        <h3>You tag a task. You go to sleep. You wake up to finished work.</h3>
-                        <p>Research, writing, analysis done overnight. Each output reviewed by a panel of 22 evaluator personas - Six review everything; the rest are pulled in by subject - Hemingway on clarity, Feynman on first principles. Quality work, not hallucinations.</p>
+                        <h3>You tag a task. You go to sleep. You wake up to verified work.</h3>
+                        <p>Research, writing, and engineering tasks execute overnight through an event-sourced task ledger and fenced autonomous runner. Single-owner leases, capability gates, budget caps, and independent review gates keep agents inside hard boundaries.</p>
                     </div>
                     <div class="diff-card">
-                        <h3>Your AI accumulates value you can share and sell.</h3>
-                        <p>The knowledge your AI builds is yours. Plain text files on your machine, in formats you can read in any editor for the next 50 years. And when your engrams are proven enough, you contribute them to the network &mdash; and earn from what your AI learned. Your intelligence, your upside.</p>
+                        <h3>Local-only, open source, and embeddable.</h3>
+                        <p>Everything lives on your drive in Markdown, YAML, and org-mode &mdash; no cloud account, zero vendor lock-in. Free and MIT-licensed, governed by 49 open specifications (Datacore Improvement Proposals, or DIPs), and packaged as <code>datacore-core</code> (Python 3.11+) when you want to embed it in your own product.</p>
                     </div>
                 </div>
-                <!-- TODO: uncomment when repos are public
                 <div class="diff-link">
-                    <a href="https://github.com/datacore-one/datacore-dips" target="_blank" rel="noopener">See how it works: Open specifications on GitHub &rarr;</a>
+                    <a href="architecture.html">Explore the v3.0 Architecture &rarr;</a>
+                    <span style="margin: 0 12px; color: var(--text-muted);">&middot;</span>
+                    <a href="https://github.com/datacore-one/datacore-dips" target="_blank" rel="noopener">Read the 49 open specifications (DIPs) &rarr;</a>
                 </div>
-                -->
             </div>
         </section>
 
@@ -1191,59 +1209,16 @@
             <div class="container">
                 <div class="section-header">
                     <h2>A day with Datacore</h2>
-                    <p>Your AI works when you work. And when you sleep.</p>
+                    <p>Capture what sessions produce, feed clean context into every tool, and delegate safely overnight.</p>
                 </div>
 
-                <!-- Morning -->
+                <!-- Step 1: Capture -->
                 <div class="workflow-step">
                     <div class="workflow-annotation">
-                        <h3>You sit down with coffee. In 10 seconds, you know exactly what matters today.</h3>
-                        <p>Your overnight work is done. Your priorities are surfaced. Your calendar is accounted for. You make decisions, not to-do lists.</p>
+                        <h3>What a working session produces stays an asset, not a forgotten log.</h3>
+                        <p>At the end of a session, Datacore extracts architecture decisions, research notes, and open tasks into plain-text files, while PLUR records every correction and preference as an engram.</p>
                     </div>
                     <div class="terminal-window terminal-hero">
-                        <div class="terminal-header">
-                            <div class="terminal-dot"></div>
-                            <div class="terminal-dot"></div>
-                            <div class="terminal-dot"></div>
-                            <span class="terminal-title">/today</span>
-                        </div>
-                        <div class="terminal-body">
-                            <span class="muted">Overnight:</span> Competitive analysis <span class="success">complete</span>. Draft blog <span class="success">ready</span>.<br>
-                            <span class="muted">Priority:</span> Board deck <span class="highlight">(Thursday)</span>. 3 key slides need your decision.<br>
-                            <span class="muted">From yesterday:</span> Your pricing strategy insight <span class="prompt">&rarr;</span> zettel, ready to cite.
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Midday -->
-                <div class="workflow-step reverse">
-                    <div class="workflow-annotation">
-                        <h3>142 emails. 38 tasks. 7 that actually need you. Two minutes later, zero.</h3>
-                        <p>Datacore processes the noise, surfaces what matters, and asks the only question that counts: what's the next action?</p>
-                    </div>
-                    <div class="terminal-window terminal-standard">
-                        <div class="terminal-header">
-                            <div class="terminal-dot"></div>
-                            <div class="terminal-dot"></div>
-                            <div class="terminal-dot"></div>
-                            <span class="terminal-title">process inbox</span>
-                        </div>
-                        <div class="terminal-body">
-                            <span class="muted">142 emails scanned. 38 tasks extracted. 7 need your decision.</span><br>
-                            <span class="prompt">&rarr;</span> "Review investor deck" <span class="muted">&mdash; next action?</span> <span class="highlight">"Draft 3 key slides"</span><br>
-                            <span class="prompt">&rarr;</span> "Quarterly report feedback" <span class="muted">&mdash;</span> <span class="success">queued for overnight research</span><br>
-                            <span class="muted">5 more routed.</span> <span class="success">Inbox clear.</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- End of day -->
-                <div class="workflow-step">
-                    <div class="workflow-annotation">
-                        <h3>Everything you learned today is captured. Without you doing anything.</h3>
-                        <p>Your preferences, your insights, your decisions - all recorded as structured knowledge that makes tomorrow's session smarter than today's.</p>
-                    </div>
-                    <div class="terminal-window terminal-standard">
                         <div class="terminal-header">
                             <div class="terminal-dot"></div>
                             <div class="terminal-dot"></div>
@@ -1251,17 +1226,60 @@
                             <span class="terminal-title">/wrap-up</span>
                         </div>
                         <div class="terminal-body">
-                            Journal updated. <span class="success">2 patterns learned</span>. 1 zettel created.<br>
-                            Tomorrow you'll remember what today's you figured out.
+                            <span class="muted">Knowledge:</span> 2 architecture decisions <span class="prompt">&rarr;</span> <span class="success">3-knowledge/decisions/</span><br>
+                            <span class="muted">Zettel:</span> Pricing model synthesis linked to <span class="highlight">[[Strategy Q2]]</span>.<br>
+                            <span class="muted">PLUR memory:</span> <span class="success">3 corrections saved as engrams</span> (local YAML).
                         </div>
                     </div>
                 </div>
 
-                <!-- Night -->
+                <!-- Step 2: Recall across tools -->
                 <div class="workflow-step reverse">
                     <div class="workflow-annotation">
-                        <h3>Tag it. Sleep. Wake up to finished work.</h3>
-                        <p>Research, writing, analysis - queued and executed overnight. Each output reviewed by a panel of 22 evaluator personas before it reaches you.</p>
+                        <h3>Open any AI tool tomorrow. It already reasons with your curated data.</h3>
+                        <p>Switch from Claude Code to Codex, Cursor, or Antigravity mid-project. Every tool reads the same plain-text knowledge base and queries the same PLUR memory over the Model Context Protocol (MCP).</p>
+                    </div>
+                    <div class="terminal-window terminal-standard">
+                        <div class="terminal-header">
+                            <div class="terminal-dot"></div>
+                            <div class="terminal-dot"></div>
+                            <div class="terminal-dot"></div>
+                            <span class="terminal-title">datacore_search + plur_recall</span>
+                        </div>
+                        <div class="terminal-body">
+                            <span class="prompt">&rarr;</span> Loaded <span class="highlight">[[Pricing Architecture v2]]</span> + 3 linked research notes.<br>
+                            <span class="prompt">&rarr;</span> PLUR injected <span class="success">4 active engrams</span> (tone, claim guards, repo rules).<br>
+                            <span class="muted">No re-explaining. No copy-pasting old session history.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 3: Morning briefing -->
+                <div class="workflow-step">
+                    <div class="workflow-annotation">
+                        <h3>Morning briefing: decisions and stalled loops, not busywork.</h3>
+                        <p>Your daily briefing pulls straight from the event-sourced task ledger, overnight deliverables, and open reviews &mdash; so you spend your morning making decisions instead of hunting for status.</p>
+                    </div>
+                    <div class="terminal-window terminal-standard">
+                        <div class="terminal-header">
+                            <div class="terminal-dot"></div>
+                            <div class="terminal-dot"></div>
+                            <div class="terminal-dot"></div>
+                            <span class="terminal-title">/today</span>
+                        </div>
+                        <div class="terminal-body">
+                            <span class="muted">Overnight:</span> Competitor synthesis <span class="success">verified</span>. PR #412 review <span class="success">ready</span>.<br>
+                            <span class="muted">Decisions waiting:</span> 2 approvals queued in <span class="highlight">inbox.org</span>.<br>
+                            <span class="muted">Stalled loops:</span> Partner spec untouched for 9 days.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 4: Guarded overnight execution -->
+                <div class="workflow-step reverse">
+                    <div class="workflow-annotation">
+                        <h3>Tag a task. Sleep. Wake up to work that respected every boundary.</h3>
+                        <p>Autonomous tasks run under single-owner leases, capability tokens, budget caps, and an independent review gate before anything merges or ships.</p>
                     </div>
                     <div class="terminal-window terminal-standard">
                         <div class="terminal-header">
@@ -1271,15 +1289,15 @@
                             <span class="terminal-title">/tomorrow</span>
                         </div>
                         <div class="terminal-body">
-                            <span class="success">4 tasks queued</span> for overnight execution.<br>
-                            Each reviewed by <span class="highlight">a panel of 22 evaluator personas</span> before delivery.<br>
-                            <span class="muted">Results in tomorrow's /today briefing.</span>
+                            <span class="success">3 tasks queued</span> with policy scopes &amp; lease fences.<br>
+                            <span class="muted">Guardrails:</span> No push to main without review. Budget cap enforced.<br>
+                            <span class="muted">Delivery:</span> Findings + diffs in tomorrow's <span class="highlight">/today</span> briefing.
                         </div>
                     </div>
                 </div>
 
                 <div class="workflow-compound">
-                    <p>Day 1, you explain your project. Day 30, it reminds you of the insight you had three weeks ago, right when you need it for today's meeting. Friday, your weekly review surfaces the three projects that stalled and the two commitments you almost forgot. Nothing is lost.</p>
+                    <p>Week 1, you capture your projects and constraints once. Week 3, your agents already write in your voice, cite your past decisions, and stop repeating mistakes you corrected weeks ago. Month 2, your structured plain-text knowledge base is a genuine operational moat that works with whichever model comes out next.</p>
                 </div>
             </div>
         </section>
@@ -1288,66 +1306,73 @@
         <section class="section" id="works-with">
             <div class="container">
                 <div class="section-header">
-                    <h2>One memory store. Every AI surface.</h2>
-                    <p>Datacore runs locally as an MCP server. Your data never leaves your machine.</p>
+                    <h2>One knowledge &amp; memory layer. Every AI harness.</h2>
+                    <p>Datacore and PLUR run locally over the Model Context Protocol (MCP) and native adapters. Your data never leaves your machine unless you sync it.</p>
                 </div>
                 <div class="diff-grid">
                     <div class="diff-card">
-                        <h3>Claude Code</h3>
-                        <p>CLI integration. Your coding agent remembers project patterns across sessions.</p>
+                        <h3>Terminal &amp; Coding Agents</h3>
+                        <p><strong>Claude Code, Codex, Antigravity, Gemini CLI, and OpenCode.</strong> Native hooks plus portable MCP commands (<code>datacore_command_run</code>) keep workflows identical across harnesses.</p>
                     </div>
                     <div class="diff-card">
-                        <h3>MCP Protocol</h3>
-                        <p>Cursor, Windsurf, Zed, and any MCP-compatible editor or agent. One standard, shared memory across all of them.</p>
+                        <h3>MCP Editors &amp; Clients</h3>
+                        <p><strong>Cursor, Windsurf, Zed, and Claude Desktop.</strong> One local MCP setup shares your structured knowledge base and PLUR memory across every editor you open.</p>
                     </div>
                     <div class="diff-card">
-                        <h3>OpenClaw</h3>
-                        <p>Local AI gateway. Connects agents, automations, and apps to the same memory — from any device.</p>
+                        <h3>Autonomous Gateways &amp; Fleets</h3>
+                        <p><strong>OpenClaw, Hermes, and scheduled agent runners.</strong> Deterministic Git fleet sync and an event-sourced task ledger coordinate multiple machines and agent pods cleanly.</p>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- How It Learns -->
+        <!-- How It Learns & PLUR -->
         <section class="section section-with-bg" id="how-it-learns">
             <div class="container">
                 <div class="section-header">
-                    <h2>How Datacore learns what you care about</h2>
-                    <p>Built on decades of cognitive science and productivity research. No hallucinations, no guesswork &mdash; structured memory that sharpens with every session.</p>
+                    <h2>Datacore organizes and executes. PLUR remembers.</h2>
+                    <p>Built on proven knowledge methods and paired with <a href="https://plur.ai" style="color: var(--accent); text-decoration: none;">PLUR</a> &mdash; an open-source, local-first memory engine where every correction makes your AI sharper, for good.</p>
                 </div>
                 <div class="science-grid">
                     <div class="science-text">
-                        <h3>Standing on the shoulders of giants</h3>
+                        <h3>Explicit knowledge, built to compound</h3>
                         <ul class="methodology-list">
-                            <li><strong>GTD</strong> (David Allen) &mdash; Capture everything, clarify next actions, review weekly. The system that frees your mind from open loops.</li>
-                            <li><strong>Zettelkasten</strong> (Niklas Luhmann) &mdash; Atomic notes linked by meaning, not hierarchy. 70,000 notes became 70 books. Your knowledge connects the same way.</li>
-                            <li><strong>Spaced repetition</strong> &mdash; Memory research shows that knowledge decays without reinforcement. Engrams surface at the right moment, strengthening what matters.</li>
-                            <li><strong>Progressive summarization</strong> (Tiago Forte) &mdash; Layer highlights on highlights. Each pass distills signal from noise. Your literature notes work the same way.</li>
+                            <li><strong>Getting Things Done (GTD)</strong> &mdash; Single capture inbox, clear next actions, weekly reviews, and an event-sourced task ledger (DIP-0034) that drives both human and agent work.</li>
+                            <li><strong>Zettelkasten</strong> &mdash; Atomic, linked plain-text notes for decisions, concepts, and literature summaries. Clean data makes every AI session dramatically sharper.</li>
+                            <li><strong>Progressive distillation</strong> &mdash; Raw transcripts and session outputs are distilled into durable reference notes and specs instead of rotting in giant prompt files.</li>
+                            <li><strong>Spaced reinforcement</strong> &mdash; Operational rules that keep helping stay active; stale rules decay out of context automatically instead of bloating your instructions.</li>
                         </ul>
                         <h3>How Datacore remembers: PLUR</h3>
-                        <p>Memory lives in <strong>PLUR</strong>, Datacore&rsquo;s companion engine. Every session, PLUR distills your decisions, preferences, and corrections into <strong>engrams</strong> &mdash; structured memory units. Engrams are not chat history. They are compressed knowledge with activation thresholds, decay curves, and domain tags. Datacore organizes; PLUR remembers &mdash; and the system sharpens itself over time.</p>
+                        <p>Operational memory lives in <a href="https://plur.ai" style="color: var(--accent); text-decoration: none;"><strong>PLUR</strong></a> (<code>@plur-ai/mcp</code>, Apache-2.0). Every session, PLUR distills your corrections, preferences, and hard-won rules into <strong>engrams</strong> stored in an open plain-YAML format on your drive. Local search with no cloud API calls surfaces the right engrams at the right moment across every tool you use.</p>
+                        <p style="margin-top: 12px;">
+                            <a href="https://plur.ai" target="_blank" rel="noopener" style="color: var(--accent); text-decoration: none; font-weight: 500;">Explore PLUR &rarr;</a>
+                            <span style="margin: 0 10px; color: var(--text-muted);">&middot;</span>
+                            <a href="https://plur.ai/spec.html" target="_blank" rel="noopener" style="color: var(--accent); text-decoration: none; font-weight: 500;">Read the Engram Spec &rarr;</a>
+                            <span style="margin: 0 10px; color: var(--text-muted);">&middot;</span>
+                            <a href="https://github.com/plur-ai/plur" target="_blank" rel="noopener" style="color: var(--accent); text-decoration: none; font-weight: 500;">PLUR on GitHub &rarr;</a>
+                        </p>
                     </div>
                     <div>
                         <div class="engram-demo">
-                            <h4>Example engram (PLUR)</h4>
+                            <h4>Example engrams (PLUR open YAML format)</h4>
                             <div class="engram-example">
-                                <span class="comment"># Learned after 3 sessions</span><br>
-                                <span class="key">statement:</span> <span class="value">"User prefers bullet points over</span><br>
-                                <span class="value">&nbsp;&nbsp;paragraphs for research output"</span><br>
-                                <span class="key">type:</span> <span class="value">behavioral</span><br>
-                                <span class="key">domain:</span> <span class="value">research.formatting</span><br>
-                                <span class="key">activation:</span> <span class="value">0.89</span><br>
-                                <span class="key">source:</span> <span class="value">3 corrections across sessions</span>
-                            </div>
-                            <div class="engram-example">
-                                <span class="comment"># Installed from community pack</span><br>
-                                <span class="key">statement:</span> <span class="value">"When writing docs, lead with</span><br>
-                                <span class="value">&nbsp;&nbsp;the outcome, not the process"</span><br>
+                                <span class="comment"># Learned from a session correction</span><br>
+                                <span class="key">statement:</span> <span class="value">"Never verify completion from</span><br>
+                                <span class="value">&nbsp;&nbsp;narrative logs; inspect the built artifact"</span><br>
                                 <span class="key">type:</span> <span class="value">procedural</span><br>
-                                <span class="key">domain:</span> <span class="value">writing.documentation</span><br>
-                                <span class="key">pack:</span> <span class="value">technical-writing-v1</span>
+                                <span class="key">domain:</span> <span class="value">agent.verification</span><br>
+                                <span class="key">commitment:</span> <span class="value">locked</span><br>
+                                <span class="key">scope:</span> <span class="value">global</span>
                             </div>
-                            <p class="engram-note">Engrams decay over time unless reinforced. High-activation engrams surface automatically. Low-activation ones are retired. The system sharpens itself.</p>
+                            <div class="engram-example">
+                                <span class="comment"># Shared across a team project space</span><br>
+                                <span class="key">statement:</span> <span class="value">"Lead technical docs with</span><br>
+                                <span class="value">&nbsp;&nbsp;the outcome and runnable command first"</span><br>
+                                <span class="key">type:</span> <span class="value">behavioral</span><br>
+                                <span class="key">domain:</span> <span class="value">writing.documentation</span><br>
+                                <span class="key">scope:</span> <span class="value">project</span>
+                            </div>
+                            <p class="engram-note">Plain YAML you can inspect, edit, version in Git, or delete at any time. Every correction makes the system sharper &mdash; across every AI harness.</p>
                         </div>
                     </div>
                 </div>
@@ -1359,33 +1384,33 @@
             <div class="container">
                 <div class="distinction-content">
                     <p class="pull-quote">Engrams don't make AI smarter. They make it experienced.</p>
-                    <p>Same model, same reasoning engine. But instead of starting from zero, your AI accumulates operational wisdom. You curate what matters. AI applies it consistently, at every session, without being asked. The result: a system that already knows what you care about before you type a word.</p>
+                    <p>Same model, same reasoning engine. But instead of starting from zero, your AI works over your curated plain-text knowledge base and carries your accumulated operational judgment. Switch frontier models whenever a better one ships &mdash; your knowledge and memory stay yours.</p>
                 </div>
             </div>
         </section>
 
-        <!-- Network -->
-        <section class="section" id="network">
+        <!-- Scale -->
+        <section class="section" id="scale">
             <div class="container">
                 <div class="section-header">
-                    <h2>Memory is the start. Here's where it goes.</h2>
-                    <p>As your AI learns, it unlocks new capabilities &mdash; and new value.</p>
+                    <h2>Start on one laptop. Scale to a team or product.</h2>
+                    <p>Same open-source primitives at every stage &mdash; no proprietary cloud rewrite required.</p>
                 </div>
                 <div class="diff-grid">
                     <div class="diff-card">
-                        <span class="phase-status live"><span class="status-dot"></span> Live</span>
-                        <h3>Install the MCP server. AI stops forgetting.</h3>
-                        <p>Thirty seconds to install. Every session from that point builds on the last. Engrams persist your preferences and patterns. Works with any MCP-compatible AI tool.</p>
+                        <span class="phase-status live"><span class="status-dot"></span> Solo &amp; Local-Only</span>
+                        <h3>Two-minute install. Zero accounts.</h3>
+                        <p>Run <code>npx @datacore-one/cli init</code>. Datacore and PLUR install together on your machine, wire into your AI tools, and turn every session into compounding knowledge.</p>
                     </div>
                     <div class="diff-card">
-                        <span class="phase-status building">Building</span>
-                        <h3>Gain access to the Intelligence Exchange.</h3>
-                        <p>When your agent reaches a knowledge threshold, it joins the peer network. Install community engram packs in one command. Contribute your proven patterns. What took months to learn transfers in seconds.</p>
+                        <span class="phase-status live"><span class="status-dot"></span> Small AI-First Teams</span>
+                        <h3>Isolated spaces, shared knowledge, guarded fleets.</h3>
+                        <p>Separate personal and team Git spaces, federate PLUR memory stores by scope, and run autonomous agents across machines with deterministic Git fleet sync and approval queues.</p>
                     </div>
                     <div class="diff-card">
-                        <span class="phase-status vision">Vision</span>
-                        <h3>Your AI earns for you.</h3>
-                        <p>High-value knowledge has economic value. When your agent contributes proven engrams to the network, it earns &mdash; automatically. The smarter your AI becomes, the more it generates. You own your agent's accumulated value.</p>
+                        <span class="phase-status live"><span class="status-dot"></span> Embeddable Core</span>
+                        <h3>Embed <code>datacore-core</code> in your own product.</h3>
+                        <p>Datacore v3.0 ships its Python 3.11+ engine as a clean MIT package with injectable storage Protocols (SQLite locally or Postgres in multi-tenant apps). <a href="mailto:hello@datacore.one" style="color: var(--accent); text-decoration: none;">Reach out</a> if you want help embedding it.</p>
                     </div>
                 </div>
             </div>
@@ -1395,49 +1420,51 @@
         <section class="section" id="extend">
             <div class="container">
                 <div class="section-header">
-                    <h2>Extend it</h2>
-                    <p>Modules for your domain. Open specifications for everything. Build for yourself, share with the network.</p>
+                    <h2>Extend it &mdash; and contribute back</h2>
+                    <p>Install only the modules you need. Build your own with the fork-and-overlay model (DIP-0001) and share them with the community.</p>
                 </div>
                 <div class="extend-grid">
                     <div class="extend-modules">
                         <div class="module-category">
-                            <h4>Work</h4>
+                            <h4>Work &amp; Operations</h4>
                             <ul>
                                 <li><strong>Meetings</strong> &mdash; standups, prep, transcripts</li>
-                                <li><strong>Mail</strong> &mdash; classify and prioritize</li>
-                                <li><strong>CRM</strong> &mdash; contacts and relationships</li>
+                                <li><strong>Mail</strong> &mdash; classify and prioritize inbox</li>
+                                <li><strong>CRM (Customer Relationship Management)</strong> &mdash; contacts and relationship history</li>
                                 <li><strong>Comms</strong> &mdash; brand, content, campaigns</li>
-                                <li><strong>Slides</strong> &mdash; generate presentations from context</li>
+                                <li><strong>Slides</strong> &mdash; generate decks from workspace context</li>
                             </ul>
                         </div>
                         <div class="module-category">
-                            <h4>Knowledge</h4>
+                            <h4>Knowledge &amp; Engineering</h4>
                             <ul>
-                                <li><strong>Research</strong> &mdash; multi-source synthesis</li>
-                                <li><strong>News</strong> &mdash; personalized daily digest</li>
-                                <li><strong>Outbox</strong> &mdash; route and archive</li>
+                                <li><strong>Research</strong> &mdash; multi-source synthesis and citations</li>
+                                <li><strong>Datacortex</strong> &mdash; local semantic knowledge graph</li>
+                                <li><strong>Dev</strong> &mdash; deploy checks, architecture canvas, formal checks</li>
+                                <li><strong>Roadmap</strong> &mdash; executable YAML roadmaps and intent graphs</li>
+                                <li><strong>News</strong> &mdash; scored daily intelligence digest</li>
                             </ul>
                         </div>
                         <div class="module-category">
-                            <h4>Personal</h4>
+                            <h4>Personal &amp; Autonomous</h4>
                             <ul>
-                                <li><strong>GTD</strong> &mdash; capture, clarify, review</li>
-                                <li><strong>Goals</strong> &mdash; OKRs and progress</li>
-                                <li><strong>Gigs</strong> &mdash; shows near you, from your library</li>
+                                <li><strong>GTD</strong> &mdash; capture, clarify, weekly review</li>
+                                <li><strong>Goals</strong> &mdash; Objectives and Key Results (OKRs) and tracking</li>
+                                <li><strong>Nightshift</strong> &mdash; fenced overnight autonomous execution</li>
+                                <li><strong>Chief of Staff</strong> &mdash; briefings, approvals, coordination</li>
                             </ul>
                         </div>
-                        <p style="color: var(--text-muted); font-size: 0.85rem; margin-top: 8px;">11 of the 17 you can install today &mdash; 10 arrive with Datacore, 7 more are one command away</p>
+                        <p style="color: var(--text-muted); font-size: 0.85rem; margin-top: 8px;">20+ open-source standalone modules in the <code>datacore-one</code> organization &mdash; install only what you need, or publish your own.</p>
                     </div>
                     <div class="extend-governance">
                         <h3>Built on open specifications</h3>
-                        <p>A growing library of open specifications &mdash; Datacore Improvement Proposals (DIPs) &mdash; defines every system behavior. 4 privacy layers protect your data. Designed for community governance &mdash; and we're building that community now.</p>
-                        <p>Every agent, every command, every workflow is documented, reviewable, and modifiable. Open source. Nothing is hidden. Nothing is proprietary.</p>
-                        <!-- TODO: uncomment when repos are public
-                        <p>
-                            <a href="https://github.com/datacore-one/datacore-dips" target="_blank" rel="noopener">Read the DIPs &rarr;</a><br>
-                            <a href="https://github.com/datacore-one/datacore" target="_blank" rel="noopener">Explore the codebase &rarr;</a>
+                        <p><strong>49 Datacore Improvement Proposals (DIPs)</strong> define every core contract &mdash; from the event-sourced task ledger (DIP-0034) to the fork-and-overlay contribution model (DIP-0001) and space privacy layers. Critical safety invariants are backed by formal verification.</p>
+                        <p>Every module, command, and workflow is plain text, reviewable, and modifiable. Free and MIT-licensed. Nothing is hidden behind a SaaS gate.</p>
+                        <p style="margin-top: 16px;">
+                            <a href="architecture.html" style="color: var(--accent); text-decoration: none; font-weight: 500;">Read the v3.0 Architecture &rarr;</a><br>
+                            <a href="https://github.com/datacore-one/datacore-dips" target="_blank" rel="noopener" style="color: var(--accent); text-decoration: none; font-weight: 500;">Browse the 49 DIPs &rarr;</a><br>
+                            <a href="https://github.com/datacore-one/datacore" target="_blank" rel="noopener" style="color: var(--accent); text-decoration: none; font-weight: 500;">Explore the codebase on GitHub &rarr;</a>
                         </p>
-                        -->
                     </div>
                 </div>
             </div>
@@ -1446,23 +1473,24 @@
         <!-- Get Started -->
         <section class="cta" id="get-started">
             <div class="container">
-                <h2>Start with memory. Scale to collective intelligence.</h2>
-                <p class="cta-subtext">Install the MCP server and your AI stops forgetting. Go further and it starts earning.</p>
+                <h2>Own your knowledge. Keep your memory.</h2>
+                <p class="cta-subtext">Install Datacore and PLUR in two minutes &mdash; free, local-only, open source, and ready for your next session.</p>
                 <div class="cta-pathways">
                     <div class="cta-pathway">
-                        <h3>Start with memory</h3>
-                        <p>MCP server install takes 30 seconds. No migration. No data import. Your next session will already be smarter than your last.</p>
+                        <h3>Install Datacore + PLUR</h3>
+                        <p>Run <code>npx @datacore-one/cli init</code> or point your AI assistant at <code>datacore.one/install.txt</code>. No cloud account. No lock-in. Requires Node.js 20+ and Python 3.11+.</p>
                         <div style="display: flex; gap: 12px; flex-wrap: wrap; margin-top: 16px;">
-                            <a href="https://github.com/datacore-one/datacore" class="btn btn-primary" target="_blank" rel="noopener">Install Now</a>
-                            <a href="index.html#install" class="btn btn-secondary">Install Guide</a>
+                            <a href="index.html#install" class="btn btn-primary">Install Guide</a>
+                            <a href="https://github.com/datacore-one/datacore" class="btn btn-secondary" target="_blank" rel="noopener">GitHub</a>
                         </div>
                     </div>
                     <div class="cta-pathway">
-                        <h3>Go further</h3>
-                        <p>Open source. Clone the repo. Read the DIPs (Datacore Improvement Proposals). Build a module and share it. Full system installation unlocks the network and nightshift execution.</p>
+                        <h3>Inspect, extend, or embed</h3>
+                        <p>Read the v3.0 architecture breakdown, browse the 49 Datacore Improvement Proposals (DIPs), or embed <code>datacore-core</code> into your own product.</p>
                         <div style="display: flex; gap: 12px; flex-wrap: wrap; margin-top: 16px;">
-                            <a href="https://github.com/datacore-one/datacore" class="code-link" target="_blank" rel="noopener">View on GitHub &rarr;</a>
-                            <a href="https://github.com/datacore-one/datacore-dips" class="code-link" target="_blank" rel="noopener">Read the DIPs &rarr;</a>
+                            <a href="architecture.html" class="code-link">v3.0 Architecture &rarr;</a>
+                            <a href="https://plur.ai" class="code-link" target="_blank" rel="noopener">PLUR Memory &rarr;</a>
+                            <a href="services.html" class="code-link">Setup &amp; Integration Help &rarr;</a>
                         </div>
                     </div>
                 </div>
@@ -1471,10 +1499,20 @@
 
         <footer>
             <div class="container">
-                <p class="footer-line">
+                <p class="footer-line" style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; align-items: center;">
+                    <a href="https://github.com/datacore-one" target="_blank" rel="noopener" style="color: var(--text-secondary); text-decoration: none;">GitHub</a>
+                    <span>&middot;</span>
+                    <a href="architecture.html" style="color: var(--text-secondary); text-decoration: none;">Architecture</a>
+                    <span>&middot;</span>
+                    <a href="https://plur.ai" target="_blank" rel="noopener" style="color: var(--text-secondary); text-decoration: none;">PLUR Memory</a>
+                    <span>&middot;</span>
+                    <a href="https://plur.ai/spec.html" target="_blank" rel="noopener" style="color: var(--text-secondary); text-decoration: none;">Engram Spec</a>
+                    <span>&middot;</span>
+                    <a href="services.html" style="color: var(--text-secondary); text-decoration: none;">Services</a>
+                    <span>&middot;</span>
                     <span class="stardate">Stardate <span id="stardate"></span></span>
                 </p>
-                <p class="footer-powered">Created and powered by Datacore</p>
+                <p class="footer-powered">Free. Open source (MIT). Local-only. Created and powered by Datacore.</p>
             </div>
         </footer>
     </div>

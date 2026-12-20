@@ -1,9 +1,10 @@
 Datacore Install Instructions for AI Agents
 ===========================================
 
-Datacore is an AI second brain: it captures what you learn, organises it with GTD
-and Zettelkasten, and runs agents that execute tasks overnight. Plain text, local
-first, on the user's own machine.
+Datacore is local-only, open-source cognitive infrastructure for human-AI
+collaboration: it captures what AI sessions produce into structured plain-text
+knowledge (GTD and Zettelkasten), and runs guarded agents overnight. Plain text,
+local-first, on the user's own machine.
 
 Datacore ships WITH PLUR, its memory engine. Datacore organises; PLUR remembers.
 Installing Datacore installs both — you do not need to install PLUR separately,
@@ -45,11 +46,11 @@ STEP 1 (alternative) — THE USER RUNS THE WIZARD THEMSELVES
   Run with its output piped or swallowed, it refuses rather than guess.
 
   Either way, init:
-    - installs missing prerequisites (Node 20+, git, Python 3.10+, gh, Claude Code)
+    - installs missing prerequisites (Node 20+, git, Python 3.11+, gh, Claude Code)
     - installs the Datacore MCP server (@datacore-one/mcp) and PLUR (@plur-ai/mcp)
     - registers BOTH with every AI tool it finds on the machine: Claude Code,
-      Claude Desktop, Cursor, Codex, Antigravity, Gemini CLI, Windsurf
-    - creates the user's ~/Data second brain and installs the chosen modules
+      Claude Desktop, Cursor, Codex, Antigravity, Gemini CLI, OpenCode, Windsurf
+    - creates the user's ~/Data workspace and installs the chosen modules
     - lets the user name their Chief of Staff and give it a personality
 
 
@@ -101,10 +102,11 @@ UPDATING
 
 
 WHAT THE USER GETS
-  ~/Data/                 their second brain, plain text, theirs
-  ~/.plur/                their memory, plain YAML engrams
-  datacore_* MCP tools    capture, search, ingest, dates, GTD, modules
-  plur_* MCP tools        learn, recall, inject, feedback, forget, status
+  ~/Data/                 their plain-text cognitive workspace, Git-backed, theirs
+  ~/.plur/                their persistent memory, plain YAML engrams (Apache-2.0)
+  datacore_* MCP tools    capture, search, ingest, dates, GTD, modules,
+                          datacore_command_run (portable workflows across harnesses)
+  plur_* MCP tools        session_start, learn, recall, feedback, forget, status
   A Chief of Staff        named by them, runs the day through an approvals
                           queue — nothing side-effecting without their decision
 
@@ -117,20 +119,15 @@ MCP CONFIG (if you are wiring a client by hand)
     }
   }
   Requires `npm install -g @datacore-one/mcp @plur-ai/mcp` first.
-  Works with Claude Code, Claude Desktop, Cursor, Windsurf, Zed, OpenClaw, and
-  any MCP-compatible client.
-
-
-DESKTOP APP
-  Optional, offered at the end of init: https://datacore.one/app.html
-  The terminal install is complete and supported on its own.
+  Works with Claude Code, Codex, Cursor, Antigravity, Gemini CLI, OpenCode,
+  Windsurf, Zed, Claude Desktop, OpenClaw, Hermes, and any MCP client.
 
 
 REQUIREMENTS
-  Node.js 20+, Python 3.10+, git, and a terminal.
+  Node.js 20+, Python 3.11+, git, and a terminal.
 
   Both versions are now CHECKED AND REFUSED, not warned about: the installer
-  stops and names the upgrade. Older Node and Python 3.9 used to pass and fail
+  stops and names the upgrade. Older Node and older Python used to pass and fail
   much later, which is how one install spent hours getting nowhere.
     node --version
     python3 --version
@@ -140,7 +137,7 @@ REQUIREMENTS
   Python 3 and the GitHub CLI are installed by the wizard when missing.
 
 IF SOMETHING GOES WRONG
-  "node 18.x is older than 20" / "python 3.9 is older than 3.10" — a refusal,
+  "node 18.x is older than 20" / "python 3.10 is older than 3.11" — a refusal,
   not a warning. Install the version named and re-run; nothing was half-built.
 
   "<user>/datacore is not a fork of datacore-one/datacore" — the user has an
