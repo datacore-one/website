@@ -6,7 +6,9 @@ echo "  Datacore Installer"
 echo "  ==================="
 echo ""
 
-MIN_NODE=20
+MIN_NODE_MAJOR=22
+MIN_NODE_MINOR=13
+MIN_NODE_LABEL="${MIN_NODE_MAJOR}.${MIN_NODE_MINOR}"
 
 # Detect OS
 if [[ "$OSTYPE" == "darwin"* ]]; then
@@ -23,29 +25,31 @@ else
     echo "    npm install -g @datacore-one/cli"
     echo "    datacore init"
     echo ""
-    echo "  Requires Node.js 20+. Or run this script inside WSL."
+    echo "  Requires Node.js ${MIN_NODE_LABEL}+. Or run this script inside WSL."
     echo ""
     exit 1
 fi
 
-# Get current Node major version (0 if not installed)
-get_node_major() {
-    if command -v node &> /dev/null; then
-        node --version | sed 's/v//' | cut -d. -f1
-    else
-        echo "0"
+# Return 0 if installed Node.js meets MIN_NODE_MAJOR.MIN_NODE_MINOR+, else 1
+node_meets_min() {
+    if ! command -v node &> /dev/null; then
+        return 1
     fi
+    local ver major minor _
+    ver=$(node --version | sed 's/^v//')
+    IFS=. read -r major minor _ <<< "${ver%%-*}"
+    [ "${major:-0}" -gt "$MIN_NODE_MAJOR" ] 2>/dev/null && return 0
+    [ "${major:-0}" -eq "$MIN_NODE_MAJOR" ] 2>/dev/null && [ "${minor:-0}" -ge "$MIN_NODE_MINOR" ] 2>/dev/null && return 0
+    return 1
 }
 
-current_node=$(get_node_major)
-
-if [ "$current_node" -ge "$MIN_NODE" ] 2>/dev/null; then
-    echo "  Node.js v$(node --version | sed 's/v//') ... ok"
+if node_meets_min; then
+    echo "  Node.js v$(node --version | sed 's/^v//') ... ok"
 else
-    if [ "$current_node" -eq "0" ]; then
+    if ! command -v node &> /dev/null; then
         echo "  Node.js not found. Installing..."
     else
-        echo "  Node.js v$(node --version | sed 's/v//') is too old (need v${MIN_NODE}+). Upgrading..."
+        echo "  Node.js v$(node --version | sed 's/^v//') is too old (need v${MIN_NODE_LABEL}+). Upgrading..."
     fi
     echo ""
 
@@ -74,17 +78,16 @@ else
     fi
 
     # Verify
-    current_node=$(get_node_major)
-    if [ "$current_node" -lt "$MIN_NODE" ] 2>/dev/null; then
+    if ! node_meets_min; then
         echo ""
-        echo "  Node.js upgrade failed. Please install Node.js ${MIN_NODE}+ manually:"
+        echo "  Node.js upgrade failed. Please install Node.js ${MIN_NODE_LABEL}+ manually:"
         echo "    https://nodejs.org/"
         echo ""
         echo "  Then re-run this script."
         exit 1
     fi
 
-    echo "  Node.js v$(node --version | sed 's/v//') ... ok"
+    echo "  Node.js v$(node --version | sed 's/^v//') ... ok"
 fi
 
 echo ""
