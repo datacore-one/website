@@ -35,10 +35,9 @@ node_meets_min() {
     if ! command -v node &> /dev/null; then
         return 1
     fi
-    local ver major minor
+    local ver major minor _
     ver=$(node --version | sed 's/^v//')
-    major=$(echo "$ver" | cut -d. -f1)
-    minor=$(echo "$ver" | cut -d. -f2)
+    IFS=. read -r major minor _ <<< "${ver%%-*}"
     [ "${major:-0}" -gt "$MIN_NODE_MAJOR" ] 2>/dev/null && return 0
     [ "${major:-0}" -eq "$MIN_NODE_MAJOR" ] 2>/dev/null && [ "${minor:-0}" -ge "$MIN_NODE_MINOR" ] 2>/dev/null && return 0
     return 1
