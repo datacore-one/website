@@ -22,7 +22,7 @@ INTERACTIVE TERMINAL (when the user runs it themselves):
   npx @datacore-one/cli@latest init
   macOS / Linux shell alternative: curl -fsSL https://datacore.one/install | bash
 
-REQUIREMENTS: Node.js 20+, Python 3.11+, git (macOS, Linux, Windows).
+REQUIREMENTS: Node.js 22.13+, Python 3.11+, git (macOS, Linux, Windows).
 MCP TOOLS: datacore_capture, datacore_search, datacore_status, datacore_date,
   datacore_command_run, datacore_command_steps; plur_session_start, plur_learn,
   plur_recall, plur_feedback, plur_session_end, plur_status.
@@ -101,7 +101,7 @@ SOURCE: https://github.com/datacore-one | MEMORY: https://plur.ai
           "url": "https://datacore.one/",
           "downloadUrl": "https://datacore.one/install",
           "installUrl": "https://www.npmjs.com/package/@datacore-one/cli",
-          "softwareRequirements": "Node.js 20+, Python 3.11+",
+          "softwareRequirements": "Node.js 22.13+, Python 3.11+",
           "softwareHelp": { "@type": "CreativeWork", "url": "https://datacore.one/llms.txt" },
           "softwareAddOn": { "@id": "https://plur.ai/#software" },
           "isRelatedTo": { "@id": "https://plur.ai/#software" },
@@ -129,7 +129,7 @@ SOURCE: https://github.com/datacore-one | MEMORY: https://plur.ai
           "description": "Install local-first cognitive infrastructure and persistent PLUR memory on any Model Context Protocol (MCP) client in about two minutes.",
           "totalTime": "PT2M",
           "tool": [
-            { "@type": "HowToTool", "name": "Node.js 20+" },
+            { "@type": "HowToTool", "name": "Node.js 22.13+" },
             { "@type": "HowToTool", "name": "Python 3.11+" }
           ],
           "step": [
@@ -175,7 +175,7 @@ SOURCE: https://github.com/datacore-one | MEMORY: https://plur.ai
             {
               "@type": "Question",
               "name": "How do I install Datacore?",
-              "acceptedAnswer": { "@type": "Answer", "text": "Run 'npx @datacore-one/cli init' for the full system — it installs Datacore and PLUR together and registers both MCP servers. If an AI assistant is installing it for you, it can run 'npx @datacore-one/cli init --print-questions', ask you in conversation, and pass '--answers answers.json'. Requires Node.js 20+ and Python 3.11+ on macOS, Linux, or Windows." }
+              "acceptedAnswer": { "@type": "Answer", "text": "Run 'npx @datacore-one/cli init' for the full system — it installs Datacore and PLUR together and registers both MCP servers. If an AI assistant is installing it for you, it can run 'npx @datacore-one/cli init --print-questions', ask you in conversation, and pass '--answers answers.json'. Requires Node.js 22.13+ and Python 3.11+ on macOS, Linux, or Windows." }
             },
             {
               "@type": "Question",
@@ -1313,7 +1313,7 @@ SOURCE: https://github.com/datacore-one | MEMORY: https://plur.ai
                 <div class="install-stack">
                     <div class="install-row">
                         <div>
-                            <span class="meta"># Terminal (Node.js 20+, Python 3.11+)</span>
+                            <span class="meta"># Terminal (Node.js 22.13+, Python 3.11+)</span>
                             <span class="t-cmd">npx @datacore-one/cli init</span>
                         </div>
                         <button type="button" class="copy-btn" data-copy="npx @datacore-one/cli init">Copy</button>

@@ -54,7 +54,7 @@ Run it in a terminal the user can see and type into: it asks real questions. For
 
 Verify with `datacore doctor`, confirm `~/Data/.mcp.json` lists both `datacore` and `plur`, then ask the assistant "What's my Datacore status?" and "What's my PLUR status?" — both should answer.
 
-Requires Node.js 20+ and Python 3.11+. Both are checked and refused, not warned about.
+Requires Node.js 22.13+ and Python 3.11+. Both are checked and refused, not warned about.
 
 Works with Claude Code, Codex, Cursor, Antigravity, Gemini CLI, OpenCode, Windsurf, Zed, Claude Desktop, OpenClaw, Hermes, and any MCP-compatible client.
 

@@ -46,7 +46,7 @@ STEP 1 (alternative) — THE USER RUNS THE WIZARD THEMSELVES
   Run with its output piped or swallowed, it refuses rather than guess.
 
   Either way, init:
-    - installs missing prerequisites (Node 20+, git, Python 3.11+, gh, Claude Code)
+    - installs missing prerequisites (Node 22.13+, git, Python 3.11+, gh, Claude Code)
     - installs the Datacore MCP server (@datacore-one/mcp) and PLUR (@plur-ai/mcp)
     - registers BOTH with every AI tool it finds on the machine: Claude Code,
       Claude Desktop, Cursor, Codex, Antigravity, Gemini CLI, OpenCode, Windsurf
@@ -124,7 +124,7 @@ MCP CONFIG (if you are wiring a client by hand)
 
 
 REQUIREMENTS
-  Node.js 20+, Python 3.11+, git, and a terminal.
+  Node.js 22.13+, Python 3.11+, git, and a terminal.
 
   Both versions are now CHECKED AND REFUSED, not warned about: the installer
   stops and names the upgrade. Older Node and older Python used to pass and fail
@@ -137,7 +137,7 @@ REQUIREMENTS
   Python 3 and the GitHub CLI are installed by the wizard when missing.
 
 IF SOMETHING GOES WRONG
-  "node 18.x is older than 20" / "python 3.10 is older than 3.11" — a refusal,
+  "node 20.x is older than 22.13" / "python 3.10 is older than 3.11" — a refusal,
   not a warning. Install the version named and re-run; nothing was half-built.
 
   "<user>/datacore is not a fork of datacore-one/datacore" — the user has an
